@@ -1,0 +1,270 @@
+group,size,datasets,splits,labels,issues,members
+G0001,10,inaturalist,excluded;test,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/370175869_676237333.jpg;inaturalist/_excluded/unusable/370175869_676237176.jpg;inaturalist/_excluded/unusable/370175869_676237114.jpg;inaturalist/brown_rot/370175869_676237024.jpg;inaturalist/_excluded/unusable/370175869_676237250.jpg;inaturalist/_excluded/unusable/370175869_676237139.jpg;inaturalist/_excluded/unusable/370175869_676237049.jpg;inaturalist/_excluded/unusable/370175869_676237294.jpg;inaturalist/_excluded/unusable/370175869_676237081.jpg;inaturalist/_excluded/unusable/370175869_676237206.jpg
+G0002,8,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/237511896_422709719.jpg;inaturalist/_excluded/unusable/237511896_422709708.jpg;inaturalist/_excluded/unusable/237511896_440862245.jpg;inaturalist/_excluded/unusable/237511896_422709715.jpg;inaturalist/_excluded/unusable/237511896_422709703.jpg;inaturalist/_excluded/unusable/237511896_440862244.jpg;inaturalist/_excluded/unusable/237511896_422709531.jpg;inaturalist/_excluded/unusable/237511896_422542476.jpg
+G0003,8,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/26851735_41720782.jpg;inaturalist/_excluded/unusable/26851735_41720924.jpg;inaturalist/_excluded/unusable/26851735_41720055.jpg;inaturalist/_excluded/unusable/26851735_41720706.jpg;inaturalist/_excluded/unusable/26851735_41721028.jpg;inaturalist/_excluded/unusable/26851735_41720124.jpg;inaturalist/_excluded/unusable/26851735_41720854.jpg;inaturalist/_excluded/unusable/26851735_41719846.jpg
+G0004,8,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/91743928_151808025.jpg;inaturalist/brown_rot/91743928_151807947.jpg;inaturalist/_excluded/unusable/91743928_151807970.jpg;inaturalist/_excluded/unusable/91743928_151808062.jpg;inaturalist/_excluded/unusable/91743928_151808220.jpg;inaturalist/_excluded/unusable/91743928_151808089.jpg;inaturalist/_excluded/unusable/91743928_151808124.jpg;inaturalist/_excluded/unusable/91743928_151807995.jpg
+G0005,8,inaturalist,excluded;test,leaf_curl;unusable,different splits (train/test leakage); different labels,inaturalist/leaf_curl/205701265_363746496.jpg;inaturalist/_excluded/unusable/205701265_363746592.jpg;inaturalist/_excluded/unusable/205701265_363746627.jpg;inaturalist/_excluded/unusable/205701265_363746743.jpg;inaturalist/_excluded/unusable/205701265_363746821.jpg;inaturalist/leaf_curl/205701265_363746946.jpg;inaturalist/_excluded/unusable/205701265_363747105.jpg;inaturalist/leaf_curl/205701265_363774613.jpg
+G0006,8,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/brown_rot/266682088_479159717.jpg;inaturalist/_excluded/unusable/266682088_479160091.jpg;inaturalist/_excluded/unusable/266682088_479160027.jpg;inaturalist/_excluded/unusable/266682088_479159911.jpg;inaturalist/_excluded/unusable/266682088_479159909.jpg;inaturalist/_excluded/unusable/266682088_479159747.jpg;inaturalist/_excluded/unusable/266682088_479159983.jpg;inaturalist/_excluded/unusable/266682088_479159907.jpg
+G0007,7,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/242996227_433248950.jpg;inaturalist/_excluded/unusable/242996227_433248946.jpg;inaturalist/_excluded/unusable/242996227_433248939.jpg;inaturalist/_excluded/unusable/242996227_433248953.jpg;inaturalist/_excluded/unusable/242996227_433248141.jpg;inaturalist/_excluded/unusable/242996227_433248936.jpg;inaturalist/_excluded/unusable/242996227_433248948.jpg
+G0008,7,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/58366480_93183633.jpg;inaturalist/_excluded/unusable/58366480_93183561.jpg;inaturalist/_excluded/unusable/58366480_93183493.jpg;inaturalist/_excluded/unusable/58366480_93183891.jpg;inaturalist/_excluded/unusable/58366480_93183530.jpg;inaturalist/_excluded/unusable/58366480_93183739.jpg;inaturalist/brown_rot/58366480_93177439.jpg
+G0009,6,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/115607043_195108469.jpg;inaturalist/_excluded/unusable/115607043_195108530.jpg;inaturalist/_excluded/unusable/115607043_195108500.jpg;inaturalist/_excluded/unusable/115607043_195108192.jpg;inaturalist/_excluded/unusable/115607043_195108406.jpg;inaturalist/_excluded/unusable/115607043_195108437.jpg
+G0010,6,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/120311758_203474567.jpg;inaturalist/leaf_curl/120311758_203474597.jpg;inaturalist/leaf_curl/120311758_203474631.jpg;inaturalist/leaf_curl/120311758_203474665.jpg;inaturalist/leaf_curl/120311758_203474705.jpg;inaturalist/leaf_curl/120311758_203474892.jpg
+G0011,6,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/160710264_277731480.jpg;inaturalist/leaf_curl/160710264_277731496.jpg;inaturalist/leaf_curl/160710264_277731507.jpg;inaturalist/leaf_curl/160710264_277731520.jpg;inaturalist/leaf_curl/160710264_277731533.jpg;inaturalist/leaf_curl/160710264_277731548.jpg
+G0012,5,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/120833434_204412884.jpg;inaturalist/_excluded/unusable/120833434_204412935.jpg;inaturalist/_excluded/unusable/120833434_204412893.jpg;inaturalist/_excluded/unusable/120833434_204412704.jpg;inaturalist/_excluded/unusable/120833434_204412685.jpg
+G0013,5,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/52503555_83466227.jpg;inaturalist/_excluded/unusable/52503555_83466341.jpg;inaturalist/brown_rot/52503555_83466308.jpg;inaturalist/_excluded/unusable/52503555_83466376.jpg;inaturalist/brown_rot/52503555_83466269.jpg
+G0014,5,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/159170870_274997329.jpg;inaturalist/leaf_curl/159170870_274997713.jpg;inaturalist/leaf_curl/159170870_274997724.jpg;inaturalist/leaf_curl/159170870_274997737.jpg;inaturalist/leaf_curl/159170870_274997980.jpg
+G0015,5,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/160948560_278160900.jpg;inaturalist/leaf_curl/160948560_278161186.jpg;inaturalist/leaf_curl/160948560_278161194.jpg;inaturalist/leaf_curl/160948560_278161270.jpg;inaturalist/leaf_curl/160948560_278161339.jpg
+G0016,5,inaturalist,val,leaf_curl,,inaturalist/leaf_curl/206783664_365692468.jpg;inaturalist/leaf_curl/206783664_365692501.jpg;inaturalist/leaf_curl/206783664_365692530.jpg;inaturalist/leaf_curl/206783664_365692554.jpg;inaturalist/leaf_curl/206783664_365692579.jpg
+G0017,5,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/212586744_375677726.jpg;inaturalist/leaf_curl/212586744_375677778.jpg;inaturalist/leaf_curl/212586744_375677836.jpg;inaturalist/leaf_curl/212586744_375677900.jpg;inaturalist/leaf_curl/212586744_375677950.jpg
+G0018,5,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/358318041_653644517.jpg;inaturalist/leaf_curl/358318041_653644516.jpg;inaturalist/leaf_curl/358318041_653644538.jpg;inaturalist/leaf_curl/358318041_653644548.jpg;inaturalist/leaf_curl/358318041_653644550.jpg
+G0019,5,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/69859299_113455993.jpg;inaturalist/leaf_curl/69859299_113456009.jpg;inaturalist/leaf_curl/69859299_113456019.jpg;inaturalist/leaf_curl/69859299_113456026.jpg;inaturalist/leaf_curl/69859299_113456033.jpg
+G0020,5,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/73519657_120036025.jpg;inaturalist/leaf_curl/73519657_120036059.jpg;inaturalist/leaf_curl/73519657_120036078.jpg;inaturalist/leaf_curl/73519657_120036101.jpg;inaturalist/leaf_curl/73519657_120036121.jpg
+G0021,5,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/brown_rot/335770066_610040962.jpg;inaturalist/_excluded/unusable/335770066_610040981.jpg;inaturalist/_excluded/unusable/335770066_610041005.jpg;inaturalist/_excluded/unusable/335770066_610041047.jpg;inaturalist/_excluded/unusable/335770066_610041027.jpg
+G0022,5,plantseg_v2,excluded;train,other_disease;sharka,different splits (train/test leakage); different labels,plantseg_v2/sharka/plum_pox_virus__plum_pox_virus_Bing_0156.jpg;plantseg_v2/_excluded/other_disease/plum_pox_virus__plum_pox_virus_Bing_0152.jpg;plantseg_v2/sharka/plum_pox_virus__plum_pox_virus_Bing_0076.jpg;plantseg_v2/sharka/plum_pox_virus__plum_pox_virus_Google_0115.jpg;plantseg_v2/sharka/plum_pox_virus__plum_pox_virus_Bing_0157.jpg
+G0023,5,roboflow_kiwi,train,psa,,roboflow_kiwi/psa/psa__kiwi__leaf__psa_052_dee1f1c4.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_054_234a0a77.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_051_c6cb2bb3.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_053_7799c8e9.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_050_ba9f5392.jpg
+G0024,5,roboflow_kiwi,val,psa,,roboflow_kiwi/psa/psa__kiwi__leaf__psa_108_f4b54755.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_109_efe09bae.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_106_f7e009c4.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_110_002632ec.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_107_fb51ea3f.jpg
+G0025,4,inaturalist,excluded,to_verify,,inaturalist/_excluded/to_verify/128326965_217962680.jpg;inaturalist/_excluded/to_verify/128326965_217962603.jpg;inaturalist/_excluded/to_verify/128326965_217962717.jpg;inaturalist/_excluded/to_verify/128326965_217962635.jpg
+G0026,4,inaturalist,excluded;test,to_verify;brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/to_verify/45614621_72336391.jpg;inaturalist/brown_rot/45614621_72336636.jpg;inaturalist/_excluded/unusable/45614621_72336628.jpg;inaturalist/_excluded/unusable/45614621_72336635.jpg
+G0027,4,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/232724516_413483011.jpg;inaturalist/_excluded/brown_rot_pome/232724516_413483070.jpg;inaturalist/_excluded/brown_rot_pome/232724516_413483066.jpg;inaturalist/_excluded/brown_rot_pome/232724516_413483092.jpg
+G0028,4,inaturalist,excluded,brown_rot_pome;unusable,different labels,inaturalist/_excluded/brown_rot_pome/243589110_434377219.jpg;inaturalist/_excluded/unusable/243589110_434377254.jpg;inaturalist/_excluded/unusable/243589110_434377328.jpg;inaturalist/_excluded/unusable/243589110_434377372.jpg
+G0029,4,inaturalist,excluded,brown_rot_pome;unusable,different labels,inaturalist/_excluded/brown_rot_pome/30770069_48090355.jpg;inaturalist/_excluded/unusable/30770069_48090372.jpg;inaturalist/_excluded/unusable/30770069_48090390.jpg;inaturalist/_excluded/unusable/30770069_48090403.jpg
+G0030,4,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/406808515_747468579.jpg;inaturalist/_excluded/brown_rot_pome/406808515_747468584.jpg;inaturalist/_excluded/brown_rot_pome/406808515_747468586.jpg;inaturalist/_excluded/brown_rot_pome/406808515_747468642.jpg
+G0031,4,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/148705504_256128085.jpg;inaturalist/_excluded/unusable/148705504_256128091.jpg;inaturalist/brown_rot/148705504_256128063.jpg;inaturalist/_excluded/unusable/148705504_256128093.jpg
+G0032,4,inaturalist,excluded;test,leaf_curl;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/159120296_274910403.jpg;inaturalist/_excluded/unusable/159120296_274910865.jpg;inaturalist/leaf_curl/159120296_274910403_a.jpg;inaturalist/leaf_curl/159120296_274910403_b.jpg
+G0033,4,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/295327940_531652769.jpg;inaturalist/_excluded/unusable/295327940_531652745.jpg;inaturalist/_excluded/unusable/295327940_531652790.jpg;inaturalist/_excluded/unusable/295327940_531652815.jpg
+G0034,4,inaturalist,excluded,brown_rot_pome;unusable,different labels,inaturalist/_excluded/unusable/408912014_751747785.jpg;inaturalist/_excluded/brown_rot_pome/408912014_751747700.jpg;inaturalist/_excluded/unusable/408912014_751747818.jpg;inaturalist/_excluded/unusable/408912014_751747802.jpg
+G0035,4,inaturalist,excluded,brown_rot_pome;unusable,different labels,inaturalist/_excluded/unusable/411314137_756665723.jpg;inaturalist/_excluded/brown_rot_pome/411314137_756644361.jpg;inaturalist/_excluded/brown_rot_pome/411314137_756644268.jpg;inaturalist/_excluded/unusable/411314137_756644732.jpg
+G0036,4,inaturalist,val,leaf_curl,,inaturalist/leaf_curl/207624361_367263405.jpg;inaturalist/leaf_curl/207624361_367263414.jpg;inaturalist/leaf_curl/207624361_367263416.jpg;inaturalist/leaf_curl/207624361_367263464.jpg
+G0037,4,inaturalist,train,brown_rot,,inaturalist/brown_rot/155988412_269688009.jpg;inaturalist/brown_rot/155988412_269687990.jpg;inaturalist/brown_rot/155988412_269687942.jpg;inaturalist/brown_rot/155988412_269687968.jpg
+G0038,4,inaturalist,excluded;val,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/brown_rot/257560032_462063140.jpg;inaturalist/_excluded/unusable/257560032_462063151.jpg;inaturalist/_excluded/unusable/257560032_462063152.jpg;inaturalist/_excluded/unusable/257560032_462063149.jpg
+G0039,4,inaturalist,test,brown_rot,,inaturalist/brown_rot/302384831_544943536.jpg;inaturalist/brown_rot/302384831_544943557.jpg;inaturalist/brown_rot/302384831_544943515.jpg;inaturalist/brown_rot/302384831_544943519.jpg
+G0040,4,inaturalist,train,brown_rot,,inaturalist/brown_rot/305582419_550985830.jpg;inaturalist/brown_rot/305582419_550985867.jpg;inaturalist/brown_rot/305582419_550985925.jpg;inaturalist/brown_rot/305582419_550986005.jpg
+G0041,4,inaturalist,train,scab,,inaturalist/scab/179953797_313381114.jpg;inaturalist/scab/179953797_313381136.jpg;inaturalist/scab/179953797_313381151.jpg;inaturalist/scab/179953797_313381173.jpg
+G0042,4,roboflow_kiwi,val,psa,,roboflow_kiwi/psa/psa__kiwi__leaf__psa_057_7b6b5c07.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_055_a2ce7bca.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_058_d96ec429.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_056_18287edd.jpg
+G0043,3,inaturalist,excluded,other_disease,,inaturalist/_excluded/other_disease/45534031_72202565.jpg;inaturalist/_excluded/other_disease/45534031_72202588.jpg;inaturalist/_excluded/other_disease/45534031_72202603.jpg
+G0044,3,inaturalist,excluded,other_disease;unusable,different labels,inaturalist/_excluded/other_disease/81688981_134001832.jpg;inaturalist/_excluded/unusable/81688981_134001872.jpg;inaturalist/_excluded/other_disease/81688981_134001847.jpg
+G0045,3,inaturalist,excluded,to_verify,,inaturalist/_excluded/to_verify/170141036_295053842.jpg;inaturalist/_excluded/to_verify/170141036_295053854.jpg;inaturalist/_excluded/to_verify/170141036_295053821.jpg
+G0046,3,inaturalist,excluded,to_verify,,inaturalist/_excluded/to_verify/220468957_390341043.jpg;inaturalist/_excluded/to_verify/220468957_390341095.jpg;inaturalist/_excluded/to_verify/220468957_390341139.jpg
+G0047,3,inaturalist,excluded,to_verify,,inaturalist/_excluded/to_verify/312248477_563736814.jpg;inaturalist/_excluded/to_verify/312248477_563736875.jpg;inaturalist/_excluded/to_verify/312248477_563736917.jpg
+G0048,3,inaturalist,excluded,to_verify,,inaturalist/_excluded/to_verify/408956748_751833255.jpg;inaturalist/_excluded/to_verify/408956748_751833282.jpg;inaturalist/_excluded/to_verify/408956748_751833315.jpg
+G0049,3,inaturalist,excluded,to_verify;unusable,different labels,inaturalist/_excluded/to_verify/54744561_87127853.jpg;inaturalist/_excluded/to_verify/54744561_87127955.jpg;inaturalist/_excluded/unusable/54744561_87127915.jpg
+G0050,3,inaturalist,excluded,to_verify;unusable,different labels,inaturalist/_excluded/to_verify/64453527_103625365.jpg;inaturalist/_excluded/unusable/64453527_103625381.jpg;inaturalist/_excluded/to_verify/64453527_103625374.jpg
+G0051,3,inaturalist,excluded,to_verify,,inaturalist/_excluded/to_verify/92209750_152642060.jpg;inaturalist/_excluded/to_verify/92209750_152642035.jpg;inaturalist/_excluded/to_verify/92209750_152642047.jpg
+G0052,3,inaturalist,excluded,brown_rot_pome;unusable,different labels,inaturalist/_excluded/brown_rot_pome/1039221_1303256.jpg;inaturalist/_excluded/unusable/1039221_1303265.jpg;inaturalist/_excluded/unusable/1039221_1303260.jpg
+G0053,3,inaturalist,excluded,brown_rot_pome;unusable,different labels,inaturalist/_excluded/brown_rot_pome/178952208_311485719.jpg;inaturalist/_excluded/brown_rot_pome/178952208_311485985.jpg;inaturalist/_excluded/unusable/178952208_311485993.jpg
+G0054,3,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/308752051_557061291.jpg;inaturalist/_excluded/brown_rot_pome/308752051_557061290.jpg;inaturalist/_excluded/brown_rot_pome/308752051_557061311.jpg
+G0055,3,inaturalist,excluded;test,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/102799019_171920599.jpg;inaturalist/brown_rot/102799019_171920594.jpg;inaturalist/brown_rot/102799019_171920585.jpg
+G0056,3,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/113322484_191482182.jpg;inaturalist/_excluded/unusable/113322484_191482142.jpg;inaturalist/brown_rot/113322484_191482100.jpg
+G0057,3,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/1346168_1665356.jpg;inaturalist/brown_rot/1346168_1665349.jpg;inaturalist/_excluded/unusable/1346168_1665362.jpg
+G0058,3,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/177863756_309403573.jpg;inaturalist/brown_rot/177863756_309403524.jpg;inaturalist/_excluded/unusable/177863756_309403610.jpg
+G0059,3,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/181031419_315448051.jpg;inaturalist/_excluded/unusable/181031419_315448049.jpg;inaturalist/_excluded/unusable/181031419_315448052.jpg
+G0060,3,inaturalist,excluded,to_verify;unusable,different labels,inaturalist/_excluded/unusable/295200856_531408436.jpg;inaturalist/_excluded/to_verify/295200856_531408440.jpg;inaturalist/_excluded/to_verify/295200856_531408442.jpg
+G0061,3,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/295346993_531689947.jpg;inaturalist/_excluded/unusable/295346993_531689910.jpg;inaturalist/_excluded/unusable/295346993_531689928.jpg
+G0062,3,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/312703982_564621453.jpg;inaturalist/_excluded/unusable/312703982_564621412.jpg;inaturalist/_excluded/unusable/312703982_564621431.jpg
+G0063,3,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/325099831_588553466.jpg;inaturalist/_excluded/unusable/325099831_588553518.jpg;inaturalist/_excluded/unusable/325099831_588553444.jpg
+G0064,3,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/354720948_647057672.jpg;inaturalist/_excluded/unusable/354720948_647057530.jpg;inaturalist/_excluded/unusable/354720948_647057375.jpg
+G0065,3,inaturalist,val,leaf_curl,,inaturalist/leaf_curl/110510138_186416266.jpg;inaturalist/leaf_curl/110510138_186416303.jpg;inaturalist/leaf_curl/110510138_186416286.jpg
+G0066,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/116724623_197058221.jpg;inaturalist/leaf_curl/116724623_197058574.jpg;inaturalist/leaf_curl/116724623_197058576.jpg
+G0067,3,inaturalist,excluded;train,leaf_curl;unusable,different splits (train/test leakage); different labels,inaturalist/leaf_curl/116896669_197359805.jpg;inaturalist/leaf_curl/116896669_197359841.jpg;inaturalist/_excluded/unusable/116896669_197359917.jpg
+G0068,3,inaturalist,val,leaf_curl,,inaturalist/leaf_curl/162304652_280631013.jpg;inaturalist/leaf_curl/162304652_280631051.jpg;inaturalist/leaf_curl/162304652_280631087.jpg
+G0069,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/163718717_283195639.jpg;inaturalist/leaf_curl/163718717_283195664.jpg;inaturalist/leaf_curl/163718717_283195694.jpg
+G0070,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/221813216_392848711.jpg;inaturalist/leaf_curl/221813216_392848776.jpg;inaturalist/leaf_curl/221813216_392848810.jpg
+G0071,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/24659389_38131264.jpg;inaturalist/leaf_curl/24659389_38131253.jpg;inaturalist/leaf_curl/24659389_38131258.jpg
+G0072,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/279661840_502217348.jpg;inaturalist/leaf_curl/279661840_502217833.jpg;inaturalist/leaf_curl/279661840_502217864.jpg
+G0073,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/360687434_658173443.jpg;inaturalist/leaf_curl/360687434_658173444.jpg;inaturalist/leaf_curl/360687434_658173431.jpg
+G0074,3,inaturalist,excluded;train,leaf_curl;unusable,different splits (train/test leakage); different labels,inaturalist/leaf_curl/361207440_659182860.jpg;inaturalist/leaf_curl/361207440_659182995.jpg;inaturalist/_excluded/unusable/361207440_659183721.jpg
+G0075,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/367846569_671782588.jpg;inaturalist/leaf_curl/367846569_671782617.jpg;inaturalist/leaf_curl/367846569_671782664.jpg
+G0076,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/45534240_72203842.jpg;inaturalist/leaf_curl/45534240_72203895.jpg;inaturalist/leaf_curl/45534240_72203908.jpg
+G0077,3,inaturalist,excluded;train,leaf_curl;to_verify,different splits (train/test leakage); different labels,inaturalist/leaf_curl/54636768_86948043.jpg;inaturalist/leaf_curl/54636768_86948002.jpg;inaturalist/_excluded/to_verify/54636768_86947972.jpg
+G0078,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/78087477_127750729.jpg;inaturalist/leaf_curl/78087477_127751573.jpg;inaturalist/leaf_curl/78087477_127751702.jpg
+G0079,3,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/81208322_133176630.jpg;inaturalist/leaf_curl/81208322_133176660.jpg;inaturalist/leaf_curl/81208322_133176697.jpg
+G0080,3,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/84795311_139410031.jpg;inaturalist/leaf_curl/84795311_139410423.jpg;inaturalist/leaf_curl/84795311_139410561.jpg
+G0081,3,inaturalist,train,brown_rot,,inaturalist/brown_rot/106524430_178962559.jpg;inaturalist/brown_rot/106524430_178962580.jpg;inaturalist/brown_rot/106524430_178962598.jpg
+G0082,3,inaturalist,val,brown_rot,,inaturalist/brown_rot/122301124_207054861.jpg;inaturalist/brown_rot/122301124_207054818.jpg;inaturalist/brown_rot/122301124_207054840.jpg
+G0083,3,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/brown_rot/132526337_225665804.jpg;inaturalist/brown_rot/132526337_225665761.jpg;inaturalist/_excluded/unusable/132526337_225665977.jpg
+G0084,3,inaturalist,train,brown_rot,,inaturalist/brown_rot/145094487_249176968.jpg;inaturalist/brown_rot/145094487_249176978.jpg;inaturalist/brown_rot/145094487_249176987.jpg
+G0085,3,inaturalist,test,brown_rot,,inaturalist/brown_rot/160782054_277858640.jpg;inaturalist/brown_rot/160782054_277860847.jpg;inaturalist/brown_rot/160782054_277858679.jpg
+G0086,3,inaturalist,train,brown_rot,,inaturalist/brown_rot/173529086_301363835.jpg;inaturalist/brown_rot/173529086_301363770.jpg;inaturalist/brown_rot/173529086_301363793.jpg
+G0087,3,inaturalist,test,brown_rot,,inaturalist/brown_rot/220634405_390656706.jpg;inaturalist/brown_rot/220634405_390656683.jpg;inaturalist/brown_rot/220634405_390656736.jpg
+G0088,3,inaturalist,train,brown_rot,,inaturalist/brown_rot/40131247_63743281.jpg;inaturalist/brown_rot/40131247_63743279.jpg;inaturalist/brown_rot/40131247_63743284.jpg
+G0089,3,inaturalist,test,scab,,inaturalist/scab/128648233_218536854.jpg;inaturalist/scab/128648233_218536896.jpg;inaturalist/scab/128648233_218536936.jpg
+G0090,3,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__train_1990.jpg;nzdl/healthy/healthy__apple__leaf__train_1995.jpg;nzdl/healthy/healthy__apple__leaf__train_1991.jpg
+G0091,3,nzdl,,to_verify,,nzdl/_excluded/to_verify/healthy__pear__fruit__train_1991.jpg;nzdl/_excluded/to_verify/healthy__pear__fruit__train_1987.jpg;nzdl/_excluded/to_verify/healthy__pear__fruit__train_1990.jpg
+G0092,3,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__valid_1937.jpg;nzdl/healthy/healthy__pear__fruit__valid_1939.jpg;nzdl/healthy/healthy__pear__fruit__valid_1938.jpg
+G0093,3,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_157.jpg;peach/Diseased_leaf/Diseased_leaf_158.jpg;peach/Diseased_leaf/Diseased_leaf_71.jpg
+G0094,3,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_168.jpg;peach/Diseased_leaf/Diseased_leaf_169.jpg;peach/Diseased_leaf/Diseased_leaf_170.jpg
+G0095,3,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_32.jpg;peach/Diseased_leaf/Diseased_leaf_33.jpg;peach/Diseased_leaf/Diseased_leaf_34.jpg
+G0096,3,PlantSeg,train,brown_rot,,plantseg/images/test/peach_brown_rot_Bing_0269.jpg;plantseg/images/train/peach_brown_rot_Bing_0166.jpg;plantseg/images/val/peach_brown_rot_Bing_0076.jpg
+G0097,3,PlantSeg,val,brown_rot,,plantseg/images/train/plum_brown_rot_Bing_0002.jpg;plantseg/images/train/plum_brown_rot_Bing_0070.jpg;plantseg/images/train/plum_brown_rot_Google_0013.jpg
+G0098,3,PlantSeg,excluded,brown_rot,,plantseg/images/train/plum_brown_rot_Bing_0049.jpg;plantseg/images/train/plum_brown_rot_Bing_0072.jpg;plantseg/images/val/plum_brown_rot_Google_0201.jpg
+G0099,3,roboflow_kiwi,train,psa,,roboflow_kiwi/psa/psa__kiwi__leaf__psa_021_ed79aaac.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_019_fd106277.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_020_5c33c62d.jpg
+G0100,3,roboflow_kiwi,train,psa,,roboflow_kiwi/psa/psa__kiwi__leaf__psa_078_d00353d2.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_081_1c06a71c.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_080_3c02c0ee.jpg
+G0101,3,roboflow_kiwi,train,psa,,roboflow_kiwi/psa/psa__kiwi__leaf__psa_126_2c502707.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_137_69a9efae.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_148_05c0f353.jpg
+G0102,3,roboflow_kiwi,train,psa,,roboflow_kiwi/psa/psa__kiwi__leaf__psa_155_17c8fb2a.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_156_ccff9b97.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_154_024b1f6a.jpg
+G0103,3,roboflow_kiwi,train,psa,,roboflow_kiwi/psa/psa__kiwi__leaf__psa_172_fe1f2913.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_174_52816e1f.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_173_9062ab6e.jpg
+G0104,2,inaturalist,excluded,leaf_curl;to_verify,different labels,inaturalist/_excluded/to_verify/109482021_184528380.jpg;inaturalist/leaf_curl/109482021_190074543.jpg
+G0105,2,inaturalist,excluded,to_verify,,inaturalist/_excluded/to_verify/129143480_219429526.jpg;inaturalist/_excluded/to_verify/129143480_219429614.jpg
+G0106,2,inaturalist,excluded,to_verify,,inaturalist/_excluded/to_verify/60504306_96757923.jpg;inaturalist/_excluded/to_verify/60504306_96757962.jpg
+G0107,2,inaturalist,excluded,to_verify,,inaturalist/_excluded/to_verify/91902638_152087443.jpg;inaturalist/_excluded/to_verify/91902638_152087464.jpg
+G0108,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/129250359_219626372.jpg;inaturalist/_excluded/brown_rot_pome/129250359_219626443.jpg
+G0109,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/131761044_224274995.jpg;inaturalist/_excluded/brown_rot_pome/131761044_224275041.jpg
+G0110,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/132021947_224764108.jpg;inaturalist/_excluded/brown_rot_pome/132021947_224764151.jpg
+G0111,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/179680033_312857519.jpg;inaturalist/_excluded/brown_rot_pome/179680033_312857539.jpg
+G0112,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/231894423_411918839.jpg;inaturalist/_excluded/brown_rot_pome/231894423_411918874.jpg
+G0113,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/235782518_419370890.jpg;inaturalist/_excluded/brown_rot_pome/235782518_419370941.jpg
+G0114,2,inaturalist,excluded,brown_rot_pome;unusable,different labels,inaturalist/_excluded/brown_rot_pome/293337800_527968360.jpg;inaturalist/_excluded/unusable/293337800_527968392.jpg
+G0115,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/312417425_564062546.jpg;inaturalist/_excluded/brown_rot_pome/312417425_564062548.jpg
+G0116,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/31790466_49793635.jpg;inaturalist/_excluded/brown_rot_pome/31790466_49793654.jpg
+G0117,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/319169779_576899566.jpg;inaturalist/_excluded/brown_rot_pome/319169779_576899571.jpg
+G0118,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/365528108_667361360.jpg;inaturalist/_excluded/brown_rot_pome/365528108_667361379.jpg
+G0119,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/377844164_690985493.jpg;inaturalist/_excluded/brown_rot_pome/377844164_690985582.jpg
+G0120,2,inaturalist,excluded,brown_rot_pome;unusable,different labels,inaturalist/_excluded/brown_rot_pome/399898575_733747969.jpg;inaturalist/_excluded/unusable/399898575_733747999.jpg
+G0121,2,inaturalist,excluded,brown_rot_pome,,inaturalist/_excluded/brown_rot_pome/61244079_97979332.jpg;inaturalist/_excluded/brown_rot_pome/61244079_97980335.jpg
+G0122,2,inaturalist,excluded;val,leaf_curl;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/116444560_196560782.jpg;inaturalist/leaf_curl/116444560_196560782_ritaglio.jpg
+G0123,2,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/118571523_200344929.jpg;inaturalist/_excluded/unusable/118571523_200344957.jpg
+G0124,2,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/183552198_312297285.jpg;inaturalist/_excluded/unusable/183552198_312297208.jpg
+G0125,2,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/188062268_329033151.jpg;inaturalist/brown_rot/188062268_329033124.jpg
+G0126,2,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/188180178_329277289.jpg;inaturalist/brown_rot/188180178_329276127.jpg
+G0127,2,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/193120902_339195162.jpg;inaturalist/brown_rot/193120902_339195153.jpg
+G0128,2,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/219945972_389356252.jpg;inaturalist/_excluded/unusable/219945972_389356253.jpg
+G0129,2,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/349345285_637257570.jpg;inaturalist/_excluded/unusable/349345285_637257540.jpg
+G0130,2,inaturalist,excluded,unusable,,inaturalist/_excluded/unusable/362050331_660774618.jpg;inaturalist/_excluded/unusable/362050331_660774967.jpg
+G0131,2,inaturalist,excluded;train,brown_rot;unusable,different splits (train/test leakage); different labels,inaturalist/_excluded/unusable/411617276_757253829.jpg;inaturalist/brown_rot/411617276_757255585.jpg
+G0132,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/111496783_188229407.jpg;inaturalist/leaf_curl/111496783_188229412.jpg
+G0133,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/116828827_197243591.jpg;inaturalist/leaf_curl/116828827_197243689.jpg
+G0134,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/119319573_201685247.jpg;inaturalist/leaf_curl/119319573_201689367.jpg
+G0135,2,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/119776675_202512606.jpg;inaturalist/leaf_curl/119776675_202512681.jpg
+G0136,2,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/120493026_203800406.jpg;inaturalist/leaf_curl/120493026_203800425.jpg
+G0137,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/158002083_273117401.jpg;inaturalist/leaf_curl/158002083_273117454.jpg
+G0138,2,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/161762731_279635700.jpg;inaturalist/leaf_curl/161762731_279635713.jpg
+G0139,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/205882960_364088358.jpg;inaturalist/leaf_curl/205882960_364088386.jpg
+G0140,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/207133879_366355474.jpg;inaturalist/leaf_curl/207133879_366355498.jpg
+G0141,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/209674628_370994018.jpg;inaturalist/leaf_curl/209674628_370996222.jpg
+G0142,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/211428368_373807385.jpg;inaturalist/leaf_curl/211428368_373807445.jpg
+G0143,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/213274635_376906509.jpg;inaturalist/leaf_curl/213274635_376906548.jpg
+G0144,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/216564244_383016166.jpg;inaturalist/leaf_curl/216564244_383016251.jpg
+G0145,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/24164883_37370321.jpg;inaturalist/leaf_curl/24164883_37370335.jpg
+G0146,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/270980181_487389981.jpg;inaturalist/leaf_curl/270980181_487390000.jpg
+G0147,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/279299351_501531183.jpg;inaturalist/leaf_curl/279299351_501531247.jpg
+G0148,2,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/280462978_503726428.jpg;inaturalist/leaf_curl/280462978_503726316.jpg
+G0149,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/285652513_513443528.jpg;inaturalist/leaf_curl/285652513_513454924.jpg
+G0150,2,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/311956338_563181736.jpg;inaturalist/leaf_curl/311956338_563181745.jpg
+G0151,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/347222073_633065643.jpg;inaturalist/leaf_curl/347222073_633065669.jpg
+G0152,2,inaturalist,val,leaf_curl,,inaturalist/leaf_curl/348962148_636512070.jpg;inaturalist/leaf_curl/348962148_636512149.jpg
+G0153,2,inaturalist,val,leaf_curl,,inaturalist/leaf_curl/350082361_638699823.jpg;inaturalist/leaf_curl/350082361_638699870.jpg
+G0154,2,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/364446220_665312737.jpg;inaturalist/leaf_curl/364446220_665312752.jpg
+G0155,2,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/367155388_670473256.jpg;inaturalist/leaf_curl/367155388_670473327.jpg
+G0156,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/372564843_680813667.jpg;inaturalist/leaf_curl/372564843_680813704.jpg
+G0157,2,inaturalist,excluded;test,leaf_curl;to_verify,different splits (train/test leakage); different labels,inaturalist/leaf_curl/55056182_87640728.jpg;inaturalist/_excluded/to_verify/55056182_87640787.jpg
+G0158,2,inaturalist,test,leaf_curl,,inaturalist/leaf_curl/5753623_7141524.jpg;inaturalist/leaf_curl/5753623_7141519.jpg
+G0159,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/5877256_7335702.jpg;inaturalist/leaf_curl/5877256_7335706.jpg
+G0160,2,inaturalist,train,leaf_curl,,inaturalist/leaf_curl/82270369_135014876.jpg;inaturalist/leaf_curl/82270369_135014724.jpg
+G0161,2,inaturalist,val,brown_rot,,inaturalist/brown_rot/103495370_173228023.jpg;inaturalist/brown_rot/103495370_173228014.jpg
+G0162,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/105151243_176363160.jpg;inaturalist/brown_rot/105151243_176363147.jpg
+G0163,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/117052409_197614557.jpg;inaturalist/brown_rot/117052409_197614688.jpg
+G0164,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/121272083_205192888.jpg;inaturalist/brown_rot/121272083_205192850.jpg
+G0165,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/121477007_205560924.jpg;inaturalist/brown_rot/121477007_205560898.jpg
+G0166,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/129175413_219484611.jpg;inaturalist/brown_rot/129175413_219484590.jpg
+G0167,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/134868846_229956915.jpg;inaturalist/brown_rot/134868846_229956851.jpg
+G0168,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/168613390_292242242.jpg;inaturalist/brown_rot/168613390_292242212.jpg
+G0169,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/178174147_309993632.jpg;inaturalist/brown_rot/178174147_309993600.jpg
+G0170,2,inaturalist,val,brown_rot,,inaturalist/brown_rot/197669935_348211538.jpg;inaturalist/brown_rot/197669935_348211531.jpg
+G0171,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/227142141_402916699.jpg;inaturalist/brown_rot/227142141_402916741.jpg
+G0172,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/231045163_410302054.jpg;inaturalist/brown_rot/231045163_410303954.jpg
+G0173,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/237320420_422339235.jpg;inaturalist/brown_rot/237320420_422331666.jpg
+G0174,2,inaturalist,val,brown_rot,,inaturalist/brown_rot/296807374_534472940.jpg;inaturalist/brown_rot/296807374_534472932.jpg
+G0175,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/301593020_543472453.jpg;inaturalist/brown_rot/301593020_543472419.jpg
+G0176,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/361138382_659053588.jpg;inaturalist/brown_rot/361138382_659053574.jpg
+G0177,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/392423721_719164773.jpg;inaturalist/brown_rot/392423721_719164836.jpg
+G0178,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/396976102_728034667.jpg;inaturalist/brown_rot/396976102_728034669.jpg
+G0179,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/397255534_728589280.jpg;inaturalist/brown_rot/397255534_728589283.jpg
+G0180,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/3983648_4701367.jpg;inaturalist/brown_rot/3983648_4701369.jpg
+G0181,2,inaturalist,val,brown_rot,,inaturalist/brown_rot/40175792_63817763.jpg;inaturalist/brown_rot/40175792_63817688.jpg
+G0182,2,inaturalist,test,brown_rot,,inaturalist/brown_rot/56441635_89945330.jpg;inaturalist/brown_rot/56441635_89945358.jpg
+G0183,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/57259882_91310694.jpg;inaturalist/brown_rot/57259882_91310707.jpg
+G0184,2,inaturalist,train,brown_rot,,inaturalist/brown_rot/70992010_115509724.jpg;inaturalist/brown_rot/70992010_115509138.jpg
+G0185,2,inaturalist,train,sharka,,inaturalist/sharka/406758898_747378064.jpg;inaturalist/sharka/406758898_747378065.jpg
+G0186,2,inaturalist,excluded;train,to_verify;scab,different splits (train/test leakage); different labels,inaturalist/scab/128512484_218295934.jpg;inaturalist/_excluded/to_verify/128512484_218295998.jpg
+G0187,2,inaturalist,train,scab,,inaturalist/scab/129532581_220142600.jpg;inaturalist/scab/129532581_220142623.jpg
+G0188,2,inaturalist,train,scab,,inaturalist/scab/326486579_591312754.jpg;inaturalist/scab/326486579_591312761.jpg
+G0189,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__fruit__test_5157.jpg;nzdl/healthy/healthy__apple__fruit__test_5156.jpg
+G0190,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__fruit__test_5161.jpg;nzdl/healthy/healthy__apple__fruit__test_5160.jpg
+G0191,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__fruit__train_1682.jpg;nzdl/healthy/healthy__apple__fruit__train_1683.jpg
+G0192,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__fruit__train_1718.jpg;nzdl/healthy/healthy__apple__fruit__train_1719.jpg
+G0193,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__fruit__train_1725.jpg;nzdl/healthy/healthy__apple__fruit__train_1727.jpg
+G0194,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__fruit__valid_1637.jpg;nzdl/healthy/healthy__apple__fruit__valid_1638.jpg
+G0195,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__train_1988.jpg;nzdl/healthy/healthy__apple__leaf__train_1989.jpg
+G0196,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__train_1992.jpg;nzdl/healthy/healthy__apple__leaf__train_1993.jpg
+G0197,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__train_2011.jpg;nzdl/healthy/healthy__apple__leaf__train_2012.jpg
+G0198,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__train_2020.jpg;nzdl/healthy/healthy__apple__leaf__train_2019.jpg
+G0199,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__train_2035.jpg;nzdl/healthy/healthy__apple__leaf__train_2034.jpg
+G0200,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__train_2065.jpg;nzdl/healthy/healthy__apple__leaf__train_2066.jpg
+G0201,2,nzdl,,to_verify,,nzdl/_excluded/to_verify/healthy__apple__leaf__train_2075.jpg;nzdl/_excluded/to_verify/healthy__apple__leaf__train_2073.jpg
+G0202,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__train_2080.jpg;nzdl/healthy/healthy__apple__leaf__train_2081.jpg
+G0203,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__train_2102.jpg;nzdl/healthy/healthy__apple__leaf__train_2103.jpg
+G0204,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__valid_1941.jpg;nzdl/healthy/healthy__apple__leaf__valid_1942.jpg
+G0205,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__valid_1956.jpg;nzdl/healthy/healthy__apple__leaf__valid_1955.jpg
+G0206,2,nzdl,,healthy,,nzdl/healthy/healthy__apple__leaf__valid_1960.jpg;nzdl/healthy/healthy__apple__leaf__valid_1961.jpg
+G0207,2,nzdl,,to_verify;healthy,different labels,nzdl/_excluded/to_verify/healthy__kiwi__leaf__train_4573.jpg;nzdl/healthy/healthy__kiwi__leaf__train_4574.jpg
+G0208,2,nzdl,,to_verify,,nzdl/_excluded/to_verify/healthy__kiwi__leaf__train_4595.jpg;nzdl/_excluded/to_verify/healthy__kiwi__leaf__train_4594.jpg
+G0209,2,nzdl,,healthy,,nzdl/healthy/healthy__kiwi__leaf__train_4673.jpg;nzdl/healthy/healthy__kiwi__leaf__train_4674.jpg
+G0210,2,nzdl,,healthy,,nzdl/healthy/healthy__kiwi__leaf__train_4699.jpg;nzdl/healthy/healthy__kiwi__leaf__train_4698.jpg
+G0211,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__test_5184.jpg;nzdl/healthy/healthy__pear__fruit__test_5183.jpg
+G0212,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__test_5191.jpg;nzdl/healthy/healthy__pear__fruit__test_5192.jpg
+G0213,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__test_5196.jpg;nzdl/healthy/healthy__pear__fruit__test_5197.jpg
+G0214,2,nzdl,,to_verify,,nzdl/_excluded/to_verify/healthy__pear__fruit__train_1947.jpg;nzdl/_excluded/to_verify/healthy__pear__fruit__train_1948.jpg
+G0215,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_1963.jpg;nzdl/healthy/healthy__pear__fruit__train_1961.jpg
+G0216,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_1967.jpg;nzdl/healthy/healthy__pear__fruit__train_1968.jpg
+G0217,2,nzdl,,to_verify,,nzdl/_excluded/to_verify/healthy__pear__fruit__train_1998.jpg;nzdl/_excluded/to_verify/healthy__pear__fruit__train_1996.jpg
+G0218,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_2004.jpg;nzdl/healthy/healthy__pear__fruit__train_2008.jpg
+G0219,2,nzdl,,to_verify,,nzdl/_excluded/to_verify/healthy__pear__fruit__train_2011.jpg;nzdl/_excluded/to_verify/healthy__pear__fruit__train_2002.jpg
+G0220,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_2041.jpg;nzdl/healthy/healthy__pear__fruit__train_2043.jpg
+G0221,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_2046.jpg;nzdl/healthy/healthy__pear__fruit__train_2044.jpg
+G0222,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_2058.jpg;nzdl/healthy/healthy__pear__fruit__train_2062.jpg
+G0223,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_2059.jpg;nzdl/healthy/healthy__pear__fruit__train_2056.jpg
+G0224,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_2065.jpg;nzdl/healthy/healthy__pear__fruit__train_2067.jpg
+G0225,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_2066.jpg;nzdl/healthy/healthy__pear__fruit__train_2064.jpg
+G0226,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__train_2078.jpg;nzdl/healthy/healthy__pear__fruit__train_2077.jpg
+G0227,2,nzdl,,to_verify,,nzdl/_excluded/to_verify/healthy__pear__fruit__valid_1933.jpg;nzdl/_excluded/to_verify/healthy__pear__fruit__valid_1934.jpg
+G0228,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__fruit__valid_1935.jpg;nzdl/healthy/healthy__pear__fruit__valid_1936.jpg
+G0229,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__leaf__test_5409.jpg;nzdl/healthy/healthy__pear__leaf__test_5410.jpg
+G0230,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__leaf__train_1901.jpg;nzdl/healthy/healthy__pear__leaf__train_1904.jpg
+G0231,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__leaf__train_1906.jpg;nzdl/healthy/healthy__pear__leaf__train_1905.jpg
+G0232,2,nzdl,,healthy,,nzdl/healthy/healthy__pear__leaf__train_1930.jpg;nzdl/healthy/healthy__pear__leaf__train_1929.jpg
+G0233,2,PeachDiseaseVisionDB,test,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_143.jpg;peach/Diseased_leaf/Diseased_leaf_144.jpg
+G0234,2,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_147.jpg;peach/Diseased_leaf/Diseased_leaf_148.jpg
+G0235,2,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_161.jpg;peach/Diseased_leaf/Diseased_leaf_162.jpg
+G0236,2,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_163.jpg;peach/Diseased_leaf/Diseased_leaf_164.jpg
+G0237,2,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_171.jpg;peach/Diseased_leaf/Diseased_leaf_172.jpg
+G0238,2,PeachDiseaseVisionDB,val,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_176.jpg;peach/Diseased_leaf/Diseased_leaf_177.jpg
+G0239,2,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_187.jpg;peach/Diseased_leaf/Diseased_leaf_188.jpg
+G0240,2,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_189.jpg;peach/Diseased_leaf/Diseased_leaf_190.jpg
+G0241,2,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_191.jpg;peach/Diseased_leaf/Diseased_leaf_192.jpg
+G0242,2,PeachDiseaseVisionDB,train,leaf_curl,,peach/Diseased_leaf/Diseased_leaf_49.jpg;peach/Diseased_leaf/Diseased_leaf_50.jpg
+G0243,2,PeachDiseaseVisionDB,train,brown_rot,,peach/Diseased_peach/Diseased_peach_104.jpg;peach/Diseased_peach/Diseased_peach_105.jpg
+G0244,2,PeachDiseaseVisionDB,val,brown_rot,,peach/Diseased_peach/Diseased_peach_124.jpg;peach/Diseased_peach/Diseased_peach_125.jpg
+G0245,2,PeachDiseaseVisionDB,test,healthy,,peach/Healthy_leaf/Healthy_leaf_04.jpg;peach/Healthy_leaf/Healthy_leaf_05.jpg
+G0246,2,PeachDiseaseVisionDB,train,healthy,,peach/Healthy_leaf/Healthy_leaf_117.jpg;peach/Healthy_leaf/Healthy_leaf_127.jpg
+G0247,2,PeachDiseaseVisionDB,train,healthy,,peach/Healthy_leaf/Healthy_leaf_118.jpg;peach/Healthy_leaf/Healthy_leaf_162.jpg
+G0248,2,PeachDiseaseVisionDB,train,healthy,,peach/Healthy_leaf/Healthy_leaf_129.jpg;peach/Healthy_leaf/Healthy_leaf_165.jpg
+G0249,2,PeachDiseaseVisionDB,train,healthy,,peach/Healthy_leaf/Healthy_leaf_43.jpg;peach/Healthy_leaf/Healthy_leaf_44.jpg
+G0250,2,PeachDiseaseVisionDB,test,healthy,,peach/Healthy_peach/Healthy_peach_101.jpg;peach/Healthy_peach/Healthy_peach_102.jpg
+G0251,2,PeachDiseaseVisionDB,train,healthy,,peach/Healthy_peach/Healthy_peach_127.jpg;peach/Healthy_peach/Healthy_peach_128.jpg
+G0252,2,PeachDiseaseVisionDB,train,healthy,,peach/Healthy_peach/Healthy_peach_135.jpg;peach/Healthy_peach/Healthy_peach_136.jpg
+G0253,2,PeachDiseaseVisionDB,test,healthy,,peach/Healthy_peach/Healthy_peach_66.jpg;peach/Healthy_peach/Healthy_peach_67.jpg
+G0254,2,PeachDiseaseVisionDB,train,healthy,,peach/Healthy_peach/Healthy_peach_90.jpg;peach/Healthy_peach/Healthy_peach_91.jpg
+G0255,2,PeachDiseaseVisionDB,train,healthy,,peach/Healthy_peach/Healthy_peach_93.jpg;peach/Healthy_peach/Healthy_peach_94.jpg
+G0256,2,PlantSeg,val,brown_rot,,plantseg/images/test/peach_brown_rot_Bing_0000.jpg;plantseg/images/train/peach_brown_rot_Bing_0341.jpg
+G0257,2,PlantSeg,excluded,brown_rot,,plantseg/images/test/peach_brown_rot_Bing_0040.jpg;plantseg/images/train/peach_brown_rot_Bing_0004.jpg
+G0258,2,PlantSeg,test,brown_rot,,plantseg/images/test/peach_brown_rot_Bing_0124.jpg;plantseg/images/train/peach_brown_rot_Bing_0038.jpg
+G0259,2,PlantSeg,train,brown_rot,,plantseg/images/test/peach_brown_rot_Bing_0141.jpg;plantseg/images/train/peach_brown_rot_Bing_0175.jpg
+G0260,2,PlantSeg,test,brown_rot,,plantseg/images/test/plum_brown_rot_Bing_0000.jpg;plantseg/images/train/plum_brown_rot_Bing_0081.jpg
+G0261,2,PlantSeg,train,scab,,plantseg/images/train/apple_scab_29.jpg;plantseg/images/train/apple_scab_google_0002.jpg
+G0262,2,PlantSeg,test,brown_rot,,plantseg/images/train/peach_brown_rot_Bing_0006.jpg;plantseg/images/train/peach_brown_rot_Bing_0266.jpg
+G0263,2,PlantSeg,excluded;train,brown_rot,different splits (train/test leakage),plantseg/images/train/peach_brown_rot_Bing_0028.jpg;plantseg/images/train/peach_brown_rot_Bing_0128.jpg
+G0264,2,PlantSeg,test,brown_rot,,plantseg/images/train/peach_brown_rot_Bing_0055.jpg;plantseg/images/train/peach_brown_rot_Google_0103.jpg
+G0265,2,PlantSeg,train,brown_rot,,plantseg/images/train/peach_brown_rot_Bing_0136.jpg;plantseg/images/val/peach_brown_rot_Bing_0072.jpg
+G0266,2,PlantSeg,train,brown_rot,,plantseg/images/train/peach_brown_rot_Bing_0196.jpg;plantseg/images/train/peach_brown_rot_Bing_0237.jpg
+G0267,2,PlantSeg,train,brown_rot,,plantseg/images/train/plum_brown_rot_Bing_0009.jpg;plantseg/images/train/plum_brown_rot_Bing_0042.jpg
+G0268,2,PlantSeg;bugwood,train;val,sharka,different splits (train/test leakage); different data sets,plantseg/images/train/plum_pox_virus_Bing_0104.jpg;bugwood/sharka/bugwood_0177027.jpg
+G0269,2,roboflow_kiwi,train,psa,,roboflow_kiwi/psa/psa__kiwi__leaf__psa_115_eb538cca.jpg;roboflow_kiwi/psa/psa__kiwi__leaf__psa_116_976ea184.jpg

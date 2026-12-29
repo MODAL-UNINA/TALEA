@@ -1,0 +1,8 @@
+# Versions that pip must never change in sowres-train: they come from conda (environment.yml).
+# Every pip install in that environment must use this file, for example:
+#     pip install -c training/pip_constraints.txt <packages>
+# Without it, pip replaces torch 2.5.1 with torch 2.15 (accelerate 1.16 requires torch>=2.6) and breaks
+# torchvision and the training.
+torch==2.5.1
+torchvision==0.20.1
+triton==3.1.0

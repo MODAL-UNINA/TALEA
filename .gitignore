@@ -1,0 +1,29 @@
+# Images: download them from the sources listed in the manifests (see README.md)
+/applescabfds/
+/bugwood/
+/diamos/
+/figure_cc_by/
+/inaturalist/
+/nzdl/
+/peach/
+/plantdoc/
+/plantseg/
+/plantseg_v2/
+/roboflow_kiwi/
+/theses_oa/
+/wikimedia_commons/
+/agrifold_data/
+
+# Runs, checkpoints, logs
+/training/runs/
+*.pt
+*.pth
+*.safetensors
+log/
+*.log
+run*.out
+.gpu.lock
+
+# Python
+__pycache__/
+*.pyc

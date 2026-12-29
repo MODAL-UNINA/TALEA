@@ -1,0 +1,2298 @@
+{
+ "meta": {
+  "script": "advisor/extract_integrated.py",
+  "note": "BOZZA estratta automaticamente: ogni record va verificato sul PDF prima dell'uso.",
+  "verify": {
+   "method": "trascrizione cella per cella delle tabelle sui PDF resi a 200-400 dpi (celle unite comprese), confronto automatico con la bozza; controlli automatici su valori e bordi",
+   "new_schema": {
+    "note": "note della colonna LIMITAZIONI D'USO E NOTE che stanno sulla riga della sostanza",
+    "note_group": "note scritte accanto alla cella del gruppo (2) quando il valore del gruppo ha l'asterisco",
+    "asterisk_without_note": "la scheda mette un asterisco ma non scrive la nota sulla riga",
+    "group_with": "sostanze nella stessa cella della colonna (2)",
+    "n_max_sa_together_with": "sostanze nella stessa cella unita della colonna (1): limite comune",
+    "components": "miscele scritte su due righe: ogni componente con i propri limiti e il proprio gruppo",
+    "restrictions_and_notes": "solo le note che valgono per tutta l'avversità (fasce gialle)"
+   },
+   "general_doubt": "Celle (1) unite su più sostanze (es. «2**» su Difenoconazolo, Tebuconazolo e il tebuconazolo della miscela): la legenda della scheda dice «(1) Numero massimo di interventi anno per singola s.a., o per sottogruppo», quindi una cella unita è il limite comune del sottogruppo, non il limite di ciascuna. Il campo «n_max_sa_insieme_a» lo dice. Coerente con «(**) Per tutti gli IBE che sono candidati alla sostituzione»: difenoconazolo e tebuconazolo sono candidati alla sostituzione (Reg. (UE) 2015/408)."
+  }
+ },
+ "record": [
+  {
+   "id": "dpi-er-2026-albicocco-monilia",
+   "host": "apricot",
+   "crop": "albicocco",
+   "disease": "brown_rot",
+   "regime": "integrato",
+   "agent": "fungo (Monilinia spp.)",
+   "pest_in_sheet": "Monilia (Monilia spp.)",
+   "category": "CRITTOGAME",
+   "treatment_criteria": "Interventi agronomici - all'impianto scegliere appropriati sesti, tenendo conto della vigoria del portinnesto e di ogni singola varietà - successivamente proporzionare adeguatamente gli apporti di azoto e gli interventi irrigui in modo da evitare una eccessiva vegetazione - curare il drenaggio Interventi di difesa - è opportuno trattare in pre-fioritura - se durante le successive fasi fino alla scamiciatura si verificano condizioni climatiche favorevoli all'infezione (elevata umidità e prolungata bagnatura della pianta), si consiglia di ripetere il trattamento - si consiglia di limitare gli interventi in pre-raccolta alle cvs ad elevata suscettibilità o in condizioni climatiche favorevoli all'infezione",
+   "active_substances": [
+    {
+     "name": "Bacillus subtilis",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Trichoderma atroviride",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Estratto acquoso di Lupinus albus dolce",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Saccaromyces cerevisiae",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Mefentrifluconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "4",
+     "group_with": [
+      "Difenoconazolo",
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Trifloxystrobin)"
+     ],
+     "note": []
+    },
+    {
+     "name": "Difenoconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "4",
+     "n_max_sa_together_with": [
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Trifloxystrobin)"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Trifloxystrobin)"
+     ],
+     "note": []
+    },
+    {
+     "name": "Tebuconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "4",
+     "n_max_sa_together_with": [
+      "Difenoconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Trifloxystrobin)"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Difenoconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Trifloxystrobin)"
+     ],
+     "note": []
+    },
+    {
+     "name": "(Tebuconazolo + Trifloxystrobin)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Tebuconazolo",
+       "n_max_sa": "2",
+       "n_max_group": "4",
+       "n_max_sa_together_with": [
+        "Difenoconazolo",
+        "Tebuconazolo"
+       ],
+       "group_with": [
+        "Mefentrifluconazolo",
+        "Difenoconazolo",
+        "Tebuconazolo"
+       ],
+       "note": []
+      },
+      {
+       "name": "Trifloxystrobin",
+       "n_max_sa": "2",
+       "n_max_group": "3",
+       "group_with": [
+        "Mandestrobin",
+        "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+       ],
+       "note": []
+      }
+     ],
+     "note": []
+    },
+    {
+     "name": "Mandestrobin",
+     "n_max_sa": "2",
+     "n_max_group": "3",
+     "group_with": [
+      "Trifloxystrobin (nella miscela Tebuconazolo + Trifloxystrobin)",
+      "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+     ],
+     "note": []
+    },
+    {
+     "name": "(Pyraclostrobin + Boscalid)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Pyraclostrobin",
+       "n_max_sa": "3",
+       "n_max_group": "3",
+       "group_with": [
+        "Trifloxystrobin (nella miscela Tebuconazolo + Trifloxystrobin)",
+        "Mandestrobin"
+       ],
+       "note": []
+      },
+      {
+       "name": "Boscalid",
+       "n_max_sa": "3",
+       "n_max_group": "4*",
+       "group_with": [
+        "Fluopyram",
+        "Penthiopyrad",
+        "Isofetamid"
+       ],
+       "note": [
+        "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid"
+       ]
+      }
+     ],
+     "note": [
+      "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid"
+     ]
+    },
+    {
+     "name": "Fluopyram",
+     "n_max_sa": "1",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Penthiopyrad",
+      "Isofetamid"
+     ],
+     "note": [
+      "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid"
+     ]
+    },
+    {
+     "name": "Penthiopyrad",
+     "n_max_sa": "2",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Fluopyram",
+      "Isofetamid"
+     ],
+     "note": [
+      "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid"
+     ]
+    },
+    {
+     "name": "Isofetamid",
+     "n_max_sa": "2",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Fluopyram",
+      "Penthiopyrad"
+     ],
+     "note": [
+      "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid"
+     ]
+    },
+    {
+     "name": "Fenexamid",
+     "n_max_sa": "3",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Fludioxonil",
+     "n_max_sa": "1",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Ciprodinil",
+     "n_max_sa": null,
+     "n_max_group": "1",
+     "group_with": [
+      "Pyrimethanil"
+     ],
+     "note": []
+    },
+    {
+     "name": "Pyrimethanil",
+     "n_max_sa": null,
+     "n_max_group": "1",
+     "group_with": [
+      "Ciprodinil"
+     ],
+     "note": []
+    }
+   ],
+   "restrictions_and_notes": [
+    "Al massimo 4 interventi all'anno contro questa avversità, ad esclusione delle sostanze attive sopra riportate"
+   ],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata albicocco",
+    "file": "difesa_albicocco_2026.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-albicocco-2026.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-ciliegio-monilia",
+   "host": "cherry",
+   "crop": "ciliegio",
+   "disease": "brown_rot",
+   "regime": "integrato",
+   "agent": "fungo (Monilinia spp.)",
+   "pest_in_sheet": "Monilia (Monilia spp.)",
+   "category": "CRITTOGAME",
+   "treatment_criteria": "Interventi agronomici - limitare l'impiego dell'azoto ed intervenire con la potatura verde per contenere la vigoria vegetativa, favorire la penetrazione della luce e la circolazione dell'aria - asportare con la potatura rami e/o branche infetti Interventi di difesa - i trattamenti possono essere necessari da inizio fioritura a caduta petali - in caso di pioggia e/o elevata umidità, intervenire anche dalla fase di invaiatura fino in prossimità della raccolta",
+   "active_substances": [
+    {
+     "name": "Trichoderma atroviride",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bacillus subtilis",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Metschnikowia fructicola",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Estratto acquoso di Lupinus albus dolce",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Fenexamid",
+     "n_max_sa": "3",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Mefentrifluconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "3",
+     "group_with": [
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "note": []
+    },
+    {
+     "name": "Tebuconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "3",
+     "n_max_sa_together_with": [
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "note": []
+    },
+    {
+     "name": "(Tebuconazolo + Tryfloxistrobin)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Tebuconazolo",
+       "n_max_sa": "2",
+       "n_max_group": "3",
+       "n_max_sa_together_with": [
+        "Tebuconazolo"
+       ],
+       "group_with": [
+        "Mefentrifluconazolo",
+        "Tebuconazolo"
+       ],
+       "note": []
+      },
+      {
+       "name": "Tryfloxistrobin",
+       "n_max_sa": null,
+       "n_max_group": "2",
+       "group_with": [
+        "Mandestrobin",
+        "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+       ],
+       "note": []
+      }
+     ],
+     "note": []
+    },
+    {
+     "name": "Mandestrobin",
+     "n_max_sa": "2",
+     "n_max_group": "2",
+     "group_with": [
+      "Tryfloxistrobin (nella miscela Tebuconazolo + Tryfloxistrobin)",
+      "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+     ],
+     "note": []
+    },
+    {
+     "name": "(Pyraclostrobin + Boscalid)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Pyraclostrobin",
+       "n_max_sa": null,
+       "n_max_group": "2",
+       "group_with": [
+        "Tryfloxistrobin (nella miscela Tebuconazolo + Tryfloxistrobin)",
+        "Mandestrobin"
+       ],
+       "note": []
+      },
+      {
+       "name": "Boscalid",
+       "n_max_sa": "2",
+       "n_max_group": "3",
+       "group_with": [
+        "Boscalid",
+        "Fluopyram",
+        "Isofetamid"
+       ],
+       "note": []
+      }
+     ],
+     "note": []
+    },
+    {
+     "name": "Boscalid",
+     "n_max_sa": "2",
+     "n_max_group": "3",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Fluopyram",
+      "Isofetamid"
+     ],
+     "note": []
+    },
+    {
+     "name": "Fluopyram",
+     "n_max_sa": "1",
+     "n_max_group": "3",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Boscalid",
+      "Isofetamid"
+     ],
+     "note": []
+    },
+    {
+     "name": "Isofetamid",
+     "n_max_sa": "2",
+     "n_max_group": "3",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Boscalid",
+      "Fluopyram"
+     ],
+     "note": []
+    },
+    {
+     "name": "Fludioxonil",
+     "n_max_sa": null,
+     "n_max_group": "1",
+     "group_with": [
+      "Fludioxonil + Ciprodinil"
+     ],
+     "note": []
+    },
+    {
+     "name": "Fludioxonil + Ciprodinil",
+     "n_max_sa": null,
+     "n_max_group": "1",
+     "group_with": [
+      "Fludioxonil"
+     ],
+     "note": []
+    }
+   ],
+   "restrictions_and_notes": [
+    "Al massimo 5 interventi all'anno contro questa avversità, ad esclusione delle sostanze attive sopra riportate"
+   ],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata ciliegio",
+    "file": "difesa_ciliegio_2026.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-ciliegio-e-ciliegio-acido-2026.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-pesco-monilia",
+   "host": "peach",
+   "crop": "pesco",
+   "disease": "brown_rot",
+   "regime": "integrato",
+   "agent": "fungo (Monilinia spp.)",
+   "pest_in_sheet": "Monilia (Monilia spp.)",
+   "category": "CRITTOGAME",
+   "treatment_criteria": "Interventi agronomici - in considerazione della scarsa efficacia degli interventi chimici, si raccomanda di prestare la massima attenzione alle misure di tipo agronomico - all'impianto scegliere appropriati sesti, tenendo conto della vigoria di ogni singolo portinnesto e di ogni singola varieta' - successivamente proporzionare adeguatamente gli apporti di azoto e gli interventi irrigui in modo da evitare un'eccessiva vegetazione - curare il drenaggio - l'esecuzione di potature verdi migliora l'arieggiamento della pianta creando condizioni meno favorevoli allo sviluppo dei marciumi - asportare e distruggere i frutti mummificati Interventi chimici - periodo fiorale: intervenire preventivamente solo su cultivar molto suscettibili se si verificano condizioni climatiche particolarmente favorevoli alla malattia - indurimento nocciolo: su varietà suscettibili intervenire in caso di condizioni climatiche favorevoli allo sviluppo della malattia - pre-raccolta: eseguire un trattamento 7-14 giorni prima della raccolta - in condizioni climatiche favorevoli alle infezioni, su varietà a maturazione medio tardiva particolarmente recettive e comunque per quelle destinate alla conservazione a medio e lungo periodo, si possono eseguire due interventi, possibilmente con sostanze attive con diverso meccanismo d'azione",
+   "active_substances": [
+    {
+     "name": "Trichoderma atroviride",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bacillus subtilis",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Saccaromyces cerevisiae",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Metschnikowia fructicola",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Polisolfuro di calcio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Estratto acquoso di Lupinus albus dolce",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Fludioxonil",
+     "n_max_sa": "1",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Ciprodinil",
+     "n_max_sa": "1",
+     "n_max_group": "1*",
+     "group_with": [
+      "Pyrimethanil"
+     ],
+     "note": [
+      "(*) Tra Ciprodinil e Pyrimethanil massimo 1 intervento"
+     ]
+    },
+    {
+     "name": "Pyrimethanil",
+     "n_max_sa": "1",
+     "n_max_group": "1*",
+     "group_with": [
+      "Ciprodinil"
+     ],
+     "note": [
+      "(*) Tra Ciprodinil e Pyrimethanil massimo 1 intervento"
+     ]
+    },
+    {
+     "name": "Mefentrifluconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "4*",
+     "group_with": [
+      "Difenoconazolo",
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "note": [
+      "(*) Per tutti gli IBE",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "Difenoconazolo",
+     "n_max_sa": "2**",
+     "n_max_group": "4*",
+     "n_max_sa_together_with": [
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "note": [
+      "(*) Per tutti gli IBE",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "Tebuconazolo",
+     "n_max_sa": "2**",
+     "n_max_group": "4*",
+     "n_max_sa_together_with": [
+      "Difenoconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Difenoconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "note": [
+      "(*) Per tutti gli IBE",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "(Tebuconazolo + Tryfloxistrobin)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Tebuconazolo",
+       "n_max_sa": "2**",
+       "n_max_group": "4*",
+       "n_max_sa_together_with": [
+        "Difenoconazolo",
+        "Tebuconazolo"
+       ],
+       "group_with": [
+        "Mefentrifluconazolo",
+        "Difenoconazolo",
+        "Tebuconazolo"
+       ],
+       "note": [
+        "(*) Per tutti gli IBE",
+        "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+       ]
+      },
+      {
+       "name": "Tryfloxistrobin",
+       "n_max_sa": null,
+       "n_max_group": "4",
+       "group_with": [
+        "Mandestrobin",
+        "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+       ],
+       "note": []
+      }
+     ],
+     "note": [
+      "(*) Per tutti gli IBE",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "Mandestrobin",
+     "n_max_sa": "2",
+     "n_max_group": "4",
+     "group_with": [
+      "Tryfloxistrobin (nella miscela Tebuconazolo + Tryfloxistrobin)",
+      "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+     ],
+     "note": []
+    },
+    {
+     "name": "(Pyraclostrobin + Boscalid)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Pyraclostrobin",
+       "n_max_sa": null,
+       "n_max_group": "4",
+       "group_with": [
+        "Tryfloxistrobin (nella miscela Tebuconazolo + Tryfloxistrobin)",
+        "Mandestrobin"
+       ],
+       "note": []
+      },
+      {
+       "name": "Boscalid",
+       "n_max_sa": "3",
+       "n_max_group": "4*",
+       "group_with": [
+        "Fluopyram",
+        "Penthiopyrad",
+        "Isofetamid"
+       ],
+       "note": [
+        "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid",
+        "Non più di 2 in sequenza"
+       ]
+      }
+     ],
+     "note": [
+      "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid",
+      "Non più di 2 in sequenza"
+     ]
+    },
+    {
+     "name": "Fluopyram",
+     "n_max_sa": "1",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Penthiopyrad",
+      "Isofetamid"
+     ],
+     "note": [
+      "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid",
+      "Non più di 2 in sequenza"
+     ]
+    },
+    {
+     "name": "Penthiopyrad",
+     "n_max_sa": "2",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Fluopyram",
+      "Isofetamid"
+     ],
+     "note": [
+      "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid",
+      "Non più di 2 in sequenza"
+     ]
+    },
+    {
+     "name": "Isofetamid",
+     "n_max_sa": "2",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Fluopyram",
+      "Penthiopyrad"
+     ],
+     "note": [
+      "(*) Tra Fluopyram, Fluxapyroxad, Penthiopyrad, Boscalid e Isofetamid",
+      "Non più di 2 in sequenza"
+     ]
+    },
+    {
+     "name": "Fenexamid",
+     "n_max_sa": "3",
+     "n_max_group": null,
+     "note": []
+    }
+   ],
+   "restrictions_and_notes": [
+    "Al massimo 5 interventi all'anno contro questa avversità, ad esclusione delle sostanze attive sopra riportate"
+   ],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pesco",
+    "file": "difesa_pesco_2026_27-1.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pesco-2026-27-1.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-susino-monilia",
+   "host": "plum",
+   "crop": "susino",
+   "disease": "brown_rot",
+   "regime": "integrato",
+   "agent": "fungo (Monilinia spp.)",
+   "pest_in_sheet": "Monilia (Monilia spp.)",
+   "category": "CRITTOGAME",
+   "treatment_criteria": "Interventi agronomici - scegliere appropriati sesti d'impianto tenendo conto della vigoria del portinnesto e di ogni singola varietà - successivamente proporzionare adeguatamente gli apporti di azoto e gli interventi irrigui in modo da evitare un eccessivo sviluppo vegetativo - curare il drenaggio Interventi chimici - su varietà ad alta recettività è opportuno intervenire in pre-fioritura - qualora durante la fioritura si verificassero condizioni climatiche favorevoli alla malattia (alta umidità o piovosità) si consiglia di ripetere il trattamento in post-fioritura - in condizioni climatiche favorevoli alla malattia, sulle cultivar ad elevata suscettibilità e su quelle destinate a medi e lunghi periodi di conservazione, si possono eseguire uno o due interventi, in prossimità della raccolta ponendo particolare attenzione ai tempi di carenza",
+   "active_substances": [
+    {
+     "name": "Estratto acquoso di semi germinati di Lupinus albus dolce",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Trichoderma atroviride",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bacillus subtilis",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Saccaromyces cerevisiae",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Metschnikowia fructicola",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Fenexamid",
+     "n_max_sa": "2",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Mefentrifluconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "3*",
+     "group_with": [
+      "Difenconazolo",
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "note": [
+      "(*) Per tutti gli IBE. 4 su cvs raccolte dal 15 agosto in poi",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "Difenconazolo",
+     "n_max_sa": "2**",
+     "n_max_group": "3*",
+     "n_max_sa_together_with": [
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Tebuconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "note": [
+      "(*) Per tutti gli IBE. 4 su cvs raccolte dal 15 agosto in poi",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "Tebuconazolo",
+     "n_max_sa": "2**",
+     "n_max_group": "3*",
+     "n_max_sa_together_with": [
+      "Difenconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Difenconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Tryfloxistrobin)"
+     ],
+     "note": [
+      "(*) Per tutti gli IBE. 4 su cvs raccolte dal 15 agosto in poi",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "(Tebuconazolo + Tryfloxistrobin)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Tebuconazolo",
+       "n_max_sa": "2**",
+       "n_max_group": "3*",
+       "n_max_sa_together_with": [
+        "Difenconazolo",
+        "Tebuconazolo"
+       ],
+       "group_with": [
+        "Mefentrifluconazolo",
+        "Difenconazolo",
+        "Tebuconazolo"
+       ],
+       "note": [
+        "(*) Per tutti gli IBE. 4 su cvs raccolte dal 15 agosto in poi",
+        "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+       ]
+      },
+      {
+       "name": "Tryfloxistrobin",
+       "n_max_sa": null,
+       "n_max_group": "3",
+       "group_with": [
+        "Mandestrobin",
+        "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+       ],
+       "note": []
+      }
+     ],
+     "note": [
+      "(*) Per tutti gli IBE. 4 su cvs raccolte dal 15 agosto in poi",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "Mandestrobin",
+     "n_max_sa": "2",
+     "n_max_group": "3",
+     "group_with": [
+      "Tryfloxistrobin (nella miscela Tebuconazolo + Tryfloxistrobin)",
+      "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+     ],
+     "note": []
+    },
+    {
+     "name": "(Pyraclostrobin + Boscalid)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Pyraclostrobin",
+       "n_max_sa": null,
+       "n_max_group": "3",
+       "group_with": [
+        "Tryfloxistrobin (nella miscela Tebuconazolo + Tryfloxistrobin)",
+        "Mandestrobin"
+       ],
+       "note": []
+      },
+      {
+       "name": "Boscalid",
+       "n_max_sa": "3",
+       "n_max_group": "3*",
+       "group_with": [
+        "Fluopyram",
+        "Isofetamid"
+       ],
+       "note": [
+        "(*) 4 sulle cvs tardive raccolte dal 15 agosto in poi"
+       ]
+      }
+     ],
+     "note": [
+      "(*) 4 sulle cvs tardive raccolte dal 15 agosto in poi"
+     ]
+    },
+    {
+     "name": "Fluopyram",
+     "n_max_sa": "1",
+     "n_max_group": "3*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Isofetamid"
+     ],
+     "note": [
+      "(*) 4 sulle cvs tardive raccolte dal 15 agosto in poi"
+     ]
+    },
+    {
+     "name": "Isofetamid",
+     "n_max_sa": "2",
+     "n_max_group": "3*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Fluopyram"
+     ],
+     "note": [
+      "(*) 4 sulle cvs tardive raccolte dal 15 agosto in poi"
+     ]
+    },
+    {
+     "name": "(Fludioxonil + Ciprodinil)",
+     "n_max_sa": null,
+     "n_max_group": "1",
+     "group_with": [
+      "Fludioxonil"
+     ],
+     "note": []
+    },
+    {
+     "name": "Fludioxonil",
+     "n_max_sa": null,
+     "n_max_group": "1",
+     "group_with": [
+      "(Fludioxonil + Ciprodinil)"
+     ],
+     "note": []
+    }
+   ],
+   "restrictions_and_notes": [],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata susino",
+    "file": "difesa_susino_2026.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-susino-2026.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-pesco-bolla",
+   "host": "peach",
+   "crop": "pesco",
+   "disease": "leaf_curl",
+   "regime": "integrato",
+   "agent": "fungo (Taphrina deformans)",
+   "pest_in_sheet": "Bolla del pesco (Taphrina deformans)",
+   "category": "CRITTOGAME",
+   "treatment_criteria": "Interventi chimici - si consiglia di eseguire un primo intervento alla caduta delle foglie - successivamente intervenire a fine inverno in forma preventiva in relazione alla prima pioggia infettante che si verifica dopo la rottura delle gemme a legno - sulla base dell'andamento climatico i Bollettini tecnici territoriali indicheranno l'eventuale necessità di ripetere l'intervento successivamente - si sconsiglia l'impiego di ziram su varietà sensibili (es. Red Haven) prima della completa defogliazione - prodotti rameici da usare preferibilmente in autunno negli impianti colpiti da batteriosi",
+   "active_substances": [
+    {
+     "name": "Trichoderma atroviride",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Polisolfuro di calcio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Prodotti rameici",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    },
+    {
+     "name": "Ziram",
+     "n_max_sa": "1",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Captano",
+     "n_max_sa": "4",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Mefentrifluconazolo",
+     "n_max_sa": null,
+     "n_max_group": "4*",
+     "group_with": [
+      "Difenoconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Zolfo)"
+     ],
+     "note": [
+      "(*) Per tutti gli IBE",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "Difenoconazolo",
+     "n_max_sa": "2**",
+     "n_max_group": "4*",
+     "n_max_sa_together_with": [
+      "Tebuconazolo (nella miscela Tebuconazolo + Zolfo)"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Tebuconazolo (nella miscela Tebuconazolo + Zolfo)"
+     ],
+     "note": [
+      "(*) Per tutti gli IBE",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "(Tebuconazolo + Zolfo)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Tebuconazolo",
+       "n_max_sa": "2**",
+       "n_max_group": "4*",
+       "n_max_sa_together_with": [
+        "Difenoconazolo"
+       ],
+       "group_with": [
+        "Mefentrifluconazolo",
+        "Difenoconazolo"
+       ],
+       "note": [
+        "(*) Per tutti gli IBE",
+        "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+       ]
+      },
+      {
+       "name": "Zolfo",
+       "n_max_sa": null,
+       "n_max_group": null,
+       "note": []
+      }
+     ],
+     "note": [
+      "(*) Per tutti gli IBE",
+      "(**) Per tutti gli IBE che sono candidati alla sostituzione"
+     ]
+    },
+    {
+     "name": "Dodina",
+     "n_max_sa": "2",
+     "n_max_group": null,
+     "note": []
+    }
+   ],
+   "restrictions_and_notes": [],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pesco",
+    "file": "difesa_pesco_2026_27-1.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pesco-2026-27-1.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-melo-ticchiolatura",
+   "host": "apple",
+   "crop": "melo",
+   "disease": "scab",
+   "regime": "integrato",
+   "agent": "fungo (Venturia inaequalis / V. pirina)",
+   "pest_in_sheet": "Ticchiolatura (Venturia inaequalis)",
+   "category": "CRITTOGAME",
+   "treatment_criteria": "Interventi chimici - cadenzare i trattamenti a turno biologico oppure adottare un turno fisso o allungato in funzione dell'andamento climatico e della persistenza del fungicida - interrompere i trattamenti antiticchiolatura dopo la fase del frutto noce se nel frutteto non si rilevano attacchi di ticchiolatura",
+   "active_substances": [
+    {
+     "name": "Prodotti rameici",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    },
+    {
+     "name": "Bacillus subtilis",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Olio essenziale arancio dolce",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Laminarina",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Polisolfuro di Calcio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Fosetil Al",
+     "n_max_sa": null,
+     "n_max_group": "10*",
+     "group_with": [
+      "Fosfonato di K"
+     ],
+     "note": [
+      "(*) Tra Fosfonato di K e Fosetil Al"
+     ]
+    },
+    {
+     "name": "Fosfonato di K",
+     "n_max_sa": null,
+     "n_max_group": "10*",
+     "group_with": [
+      "Fosetil Al"
+     ],
+     "note": [
+      "(*) Tra Fosfonato di K e Fosetil Al"
+     ]
+    },
+    {
+     "name": "(Dithianon + Fosfonato di K)",
+     "n_max_sa": "6*",
+     "n_max_group": "18",
+     "group_with": [
+      "Dithianon",
+      "Captano"
+     ],
+     "note": [
+      "(*) Tra Fosfonato di K e Fosetil Al al massimo 10 interventi"
+     ]
+    },
+    {
+     "name": "Dithianon",
+     "n_max_sa": null,
+     "n_max_group": "18",
+     "group_with": [
+      "(Dithianon + Fosfonato di K)",
+      "Captano"
+     ],
+     "note": []
+    },
+    {
+     "name": "Captano",
+     "n_max_sa": "10",
+     "n_max_group": "18",
+     "group_with": [
+      "(Dithianon + Fosfonato di K)",
+      "Dithianon"
+     ],
+     "note": []
+    },
+    {
+     "name": "Dodina",
+     "n_max_sa": "2",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Ziram",
+     "n_max_sa": "2",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "(Pyraclostrobin + Boscalid)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Pyraclostrobin",
+       "n_max_sa": null,
+       "n_max_group": "3",
+       "note": []
+      },
+      {
+       "name": "Boscalid",
+       "n_max_sa": "3",
+       "n_max_group": "4",
+       "group_with": [
+        "Fluxapyroxad",
+        "Penthiopyrad",
+        "Fluopyram"
+       ],
+       "note": []
+      }
+     ],
+     "note": []
+    },
+    {
+     "name": "Fluxapyroxad",
+     "n_max_sa": "3",
+     "n_max_group": "4",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Penthiopyrad",
+      "Fluopyram"
+     ],
+     "note": []
+    },
+    {
+     "name": "Penthiopyrad",
+     "n_max_sa": "2",
+     "n_max_group": "4",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Fluxapyroxad",
+      "Fluopyram"
+     ],
+     "note": []
+    },
+    {
+     "name": "Fluopyram",
+     "n_max_sa": "3",
+     "n_max_group": "4",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Fluxapyroxad",
+      "Penthiopyrad"
+     ],
+     "note": []
+    },
+    {
+     "name": "Fluazinam",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Fare attenzione al tempo di carenza (60 - 63 giorni)"
+     ]
+    },
+    {
+     "name": "Pyrimethanil",
+     "n_max_sa": null,
+     "n_max_group": "4",
+     "group_with": [
+      "Ciprodinil"
+     ],
+     "note": []
+    },
+    {
+     "name": "Ciprodinil",
+     "n_max_sa": "2",
+     "n_max_group": "4",
+     "group_with": [
+      "Pyrimethanil"
+     ],
+     "note": []
+    },
+    {
+     "name": "Mefentrifluconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "5",
+     "group_with": [
+      "Penconazolo",
+      "Tebuconazolo",
+      "Tetraconazolo",
+      "Difenconazolo"
+     ],
+     "note": [
+      "Si consiglia l'uso degli IBE in miscela con altri fungicidi"
+     ]
+    },
+    {
+     "name": "Penconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "5",
+     "n_max_sa_together_with": [
+      "Tebuconazolo"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Tebuconazolo",
+      "Tetraconazolo",
+      "Difenconazolo"
+     ],
+     "note": [
+      "Si consiglia l'uso degli IBE in miscela con altri fungicidi"
+     ]
+    },
+    {
+     "name": "Tebuconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "5",
+     "n_max_sa_together_with": [
+      "Penconazolo"
+     ],
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Penconazolo",
+      "Tetraconazolo",
+      "Difenconazolo"
+     ],
+     "note": [
+      "Si consiglia l'uso degli IBE in miscela con altri fungicidi"
+     ]
+    },
+    {
+     "name": "Tetraconazolo",
+     "n_max_sa": null,
+     "n_max_group": "5",
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Penconazolo",
+      "Tebuconazolo",
+      "Difenconazolo"
+     ],
+     "note": [
+      "Si consiglia l'uso degli IBE in miscela con altri fungicidi"
+     ]
+    },
+    {
+     "name": "Difenconazolo",
+     "n_max_sa": null,
+     "n_max_group": "5",
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Penconazolo",
+      "Tebuconazolo",
+      "Tetraconazolo"
+     ],
+     "note": [
+      "Si consiglia l'uso degli IBE in miscela con altri fungicidi"
+     ]
+    }
+   ],
+   "restrictions_and_notes": [],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata melo",
+    "file": "difesa_melo_2026.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-melo-2026.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-pero-ticchiolatura",
+   "host": "pear",
+   "crop": "pero",
+   "disease": "scab",
+   "regime": "integrato",
+   "agent": "fungo (Venturia inaequalis / V. pirina)",
+   "pest_in_sheet": "Ticchiolatura (Venturia pirina)",
+   "category": "CRITTOGAME",
+   "treatment_criteria": "Interventi di difesa - intervenire preventivamente a partire dalla fase di rottura gemme cadenzando i trattamenti in relazione alla sensibilità varietale e alle condizioni climatiche - nei frutteti indenni sospendere gli interventi a fine volo delle ascospore, secondo le indicazioni riportate nei Bollettini tecnici territoriali - per Dodina e Dithianon si sconsiglia l'impiego su varietà sensibili alla maculatura bruna dopo l'allegagione - per i QoI se ne consiglia l'uso con prodotti a diverso meccanismo d'azione e se ne sconsiglia l'utilizzo con infezioni in atto - per le anilino-pirimidine se ne consiglia l'uso con prodotti a diverso meccanismo d'azione",
+   "active_substances": [
+    {
+     "name": "Laminarina",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Prodotti rameici",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    },
+    {
+     "name": "Bacillus subtilis",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Olio essenziale di arancio dolce",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Fosetil Al",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "n_max_sa_together_with": [
+      "Fosfonato di potassio"
+     ],
+     "note": [
+      "(*) Tra Fosfonato di K e Fosetil Al al massimo 10 interventi"
+     ]
+    },
+    {
+     "name": "Fosfonato di potassio",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "n_max_sa_together_with": [
+      "Fosetil Al"
+     ],
+     "note": [
+      "(*) Tra Fosfonato di K e Fosetil Al al massimo 10 interventi"
+     ]
+    },
+    {
+     "name": "(Ditianon + Fosfonato di K)",
+     "n_max_sa": "(*)",
+     "n_max_group": "16",
+     "group_with": [
+      "Ditianon",
+      "Captano"
+     ],
+     "note": [
+      "(*) Tra Fosfonato di K e Fosetil Al al massimo 10 interventi"
+     ]
+    },
+    {
+     "name": "Ditianon",
+     "n_max_sa": null,
+     "n_max_group": "16",
+     "group_with": [
+      "(Ditianon + Fosfonato di K)",
+      "Captano"
+     ],
+     "note": []
+    },
+    {
+     "name": "Captano",
+     "n_max_sa": "10*",
+     "n_max_group": "16",
+     "group_with": [
+      "(Ditianon + Fosfonato di K)",
+      "Ditianon"
+     ],
+     "note": [
+      "(*) Possibili rischi di fitotossicità con olio bianco"
+     ]
+    },
+    {
+     "name": "Polisolfuro di Calcio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Dodina",
+     "n_max_sa": "4",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Trifloxystrobin",
+     "n_max_sa": null,
+     "n_max_group": "3",
+     "group_with": [
+      "Pyraclostrobin",
+      "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+     ],
+     "note": []
+    },
+    {
+     "name": "Pyraclostrobin",
+     "n_max_sa": null,
+     "n_max_group": "3",
+     "group_with": [
+      "Trifloxystrobin",
+      "Pyraclostrobin (nella miscela Pyraclostrobin + Boscalid)"
+     ],
+     "note": []
+    },
+    {
+     "name": "(Pyraclostrobin + Boscalid)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Pyraclostrobin",
+       "n_max_sa": null,
+       "n_max_group": "3",
+       "group_with": [
+        "Trifloxystrobin",
+        "Pyraclostrobin"
+       ],
+       "note": []
+      },
+      {
+       "name": "Boscalid",
+       "n_max_sa": "3",
+       "n_max_group": "4*",
+       "group_with": [
+        "Penthiopirad",
+        "Fluxapyroxad",
+        "Fluopyram"
+       ],
+       "note": [
+        "(*) I 4 trattamenti vanno eseguiti almeno in due blocchi"
+       ]
+      }
+     ],
+     "note": [
+      "(*) I 4 trattamenti vanno eseguiti almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Penthiopirad",
+     "n_max_sa": "2",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Fluxapyroxad",
+      "Fluopyram"
+     ],
+     "note": [
+      "(*) I 4 trattamenti vanno eseguiti almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Fluxapyroxad",
+     "n_max_sa": "3",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Penthiopirad",
+      "Fluopyram"
+     ],
+     "note": [
+      "(*) I 4 trattamenti vanno eseguiti almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Fluopyram",
+     "n_max_sa": "3",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid (nella miscela Pyraclostrobin + Boscalid)",
+      "Penthiopirad",
+      "Fluxapyroxad"
+     ],
+     "note": [
+      "(*) I 4 trattamenti vanno eseguiti almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Difenoconazolo",
+     "n_max_sa": null,
+     "n_max_group": "6*",
+     "group_with": [
+      "Tebuconazolo",
+      "Tetraconazolo",
+      "Penconazolo",
+      "Mefentrifluconazolo"
+     ],
+     "note": [
+      "(*) Tra gli IBE"
+     ]
+    },
+    {
+     "name": "Tebuconazolo",
+     "n_max_sa": "3",
+     "n_max_group": "6*",
+     "group_with": [
+      "Difenoconazolo",
+      "Tetraconazolo",
+      "Penconazolo",
+      "Mefentrifluconazolo"
+     ],
+     "note": [
+      "(*) Tra gli IBE"
+     ]
+    },
+    {
+     "name": "Tetraconazolo",
+     "n_max_sa": null,
+     "n_max_group": "6*",
+     "group_with": [
+      "Difenoconazolo",
+      "Tebuconazolo",
+      "Penconazolo",
+      "Mefentrifluconazolo"
+     ],
+     "note": [
+      "(*) Tra gli IBE"
+     ]
+    },
+    {
+     "name": "Penconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "6*",
+     "group_with": [
+      "Difenoconazolo",
+      "Tebuconazolo",
+      "Tetraconazolo",
+      "Mefentrifluconazolo"
+     ],
+     "note": [
+      "(*) Tra gli IBE"
+     ]
+    },
+    {
+     "name": "Mefentrifluconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "6*",
+     "group_with": [
+      "Difenoconazolo",
+      "Tebuconazolo",
+      "Tetraconazolo",
+      "Penconazolo"
+     ],
+     "note": [
+      "(*) Tra gli IBE"
+     ]
+    },
+    {
+     "name": "Pyrimethanil",
+     "n_max_sa": null,
+     "n_max_group": "6*",
+     "group_with": [
+      "Ciprodinil"
+     ],
+     "note": [
+      "(*)Si consiglia di eseguire interventi almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Ciprodinil",
+     "n_max_sa": "3",
+     "n_max_group": "6*",
+     "group_with": [
+      "Pyrimethanil"
+     ],
+     "note": [
+      "(*)Si consiglia di eseguire interventi almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Fluazinam",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Possibili rischi di fitotossicità con olio bianco"
+     ]
+    },
+    {
+     "name": "Ziram",
+     "n_max_sa": "4",
+     "n_max_group": null,
+     "note": []
+    }
+   ],
+   "restrictions_and_notes": [],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pero",
+    "file": "difesa_pero_2026_26-2.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pero-26-2-2026.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-albicocco-sharka",
+   "host": "apricot",
+   "crop": "albicocco",
+   "disease": "sharka",
+   "regime": "integrato",
+   "agent": "virus (Plum pox virus), trasmesso da afidi",
+   "pest_in_sheet": "Sharka (Plum pox virus)",
+   "category": "VIROSI",
+   "treatment_criteria": "Interventi agronomici - impiegare materiale vivaistico certificato - effettuare controlli periodici e se si individuano sintomi avvisare tempestivamente il Servizio fitosanitario regionale - applicare rigorosamente le prescrizioni previste dagli Ispettori fitosanitari",
+   "active_substances": [],
+   "restrictions_and_notes": [],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata albicocco",
+    "file": "difesa_albicocco_2026.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-albicocco-2026.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     2
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-pesco-sharka",
+   "host": "peach",
+   "crop": "pesco",
+   "disease": "sharka",
+   "regime": "integrato",
+   "agent": "virus (Plum pox virus), trasmesso da afidi",
+   "pest_in_sheet": "Sharka (Plum pox virus)",
+   "category": "VIROSI",
+   "treatment_criteria": "Interventi agronomici - impiegare materiale vivaistico certificato - effettuare controlli periodici e, se si individuano sintomi, avvisare tempestivamente il Servizio fitosanitario regionale - applicare rigorosamente le prescrizioni previste dagli Ispettori fitosanitari",
+   "active_substances": [],
+   "restrictions_and_notes": [],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pesco",
+    "file": "difesa_pesco_2026_27-1.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pesco-2026-27-1.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     2
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-susino-sharka",
+   "host": "plum",
+   "crop": "susino",
+   "disease": "sharka",
+   "regime": "integrato",
+   "agent": "virus (Plum pox virus), trasmesso da afidi",
+   "pest_in_sheet": "Sharka (Plum pox virus)",
+   "category": "VIROSI",
+   "treatment_criteria": "Interventi agronomici - impiegare materiale vivaistico certificato - effettuare controlli periodici e, se si individuano sintomi, avvisare tempestivamente il Servizio fitosanitario regionale - applicare rigorosamente le prescrizioni previste dagli Ispettori fitosanitari",
+   "active_substances": [],
+   "restrictions_and_notes": [],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata susino",
+    "file": "difesa_susino_2026.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-susino-2026.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-actinidia-psa",
+   "host": "kiwi",
+   "crop": "actinidia",
+   "disease": "psa",
+   "regime": "integrato",
+   "agent": "batterio (Pseudomonas syringae pv. actinidiae)",
+   "pest_in_sheet": "Batteriosi (PSA=Pseudomonas syringae pv. actinidiae, Pseudomonas spp.)",
+   "category": "BATTERIOSI",
+   "treatment_criteria": "Interventi agronomici - impiegare materiale di propagazione sano secondo le indicazioni stabilite dal Servizio fitosanitario regionale - effettuare concimazioni equilibrate - effettuare una potatura che consenta un buon arieggiamento della chioma - effettuare la disinfezione degli attrezzi da taglio con sali di ammonio quaternari (benzalconio cloruro) - disinfettare le superfici di taglio e ricoprirle con mastici protettivi - evitare irrigazioni sovrachioma - monitorare frequentemente gli impianti - tagliare ed eliminare le parti infette ad una distanza di almeno 60 cm al di sotto dell'area colpita Interventi chimici intervenire in considerazione dell'andamento stagionale e sulla base delle indicazioni dei Bollettini tecnici provinciali",
+   "active_substances": [
+    {
+     "name": "Bacillus subtilis",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [],
+     "asterisk_without_note": true
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Da impiegare preferibilmente in fioritura"
+     ]
+    },
+    {
+     "name": "Laminarina",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Prodotti rameici",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    },
+    {
+     "name": "Forchlorfenuron",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Impiegabile esclusivamente o contro il PSA oppure per l'incremento del calibro"
+     ]
+    }
+   ],
+   "restrictions_and_notes": [],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata actinidia",
+    "file": "difesa_actinidia_2026.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-actinidia-2026.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  },
+  {
+   "id": "dpi-er-2026-pero-maculatura_bruna",
+   "host": "pear",
+   "crop": "pero",
+   "disease": "brown_spot",
+   "regime": "integrato",
+   "agent": "fungo (Stemphylium vesicarium)",
+   "pest_in_sheet": "Maculatura bruna (Stemphylium vesicarium)",
+   "category": "CRITTOGAME",
+   "treatment_criteria": "Interventi agronomici - limitare l'irrigazione, in particolare quella soprachioma - interrare le foglie colpite trattate preventivamente con urea - raccogliere e distruggere i frutti colpiti - nei pereti colpiti in forma grave nell'anno precedente, si prevedono interventi a cadenza di 6-8 giorni con particolare attenzione nei periodi caratterizzati da prolungata bagnatura - nei pereti ancora indenni, si consiglia di effettuare rilievi settimanali allo scopo di poter intervenire alla comparsa delle prime macchie Il momento preciso per l'intervento è indicato dai Bollettini tecnici provinciali sulla base delle indicazioni dei modelli previsionali Alcune delle cv sensibili alla maculatura: Abate Fetel, Decana, Kaiser, Passa Crassana, Harrow sweet, Rosada, Conference, General Leclerc, Pakam's triunph, Decana di inverno, Angelys, Cascade e Ercole d'Este",
+   "active_substances": [
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "(Trichoderma asperellum + Trichoderma gamsii)",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Per trattamento del cotico erboso"
+     ]
+    },
+    {
+     "name": "Bacillus subtilis",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Prodotti rameici",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Fosfonato di potassio",
+     "n_max_sa": null,
+     "n_max_group": "(*)",
+     "group_with": [
+      "Fosetil Al"
+     ],
+     "note": [
+      "(*) Tra Fosfonato di K e Fosetil Al al massimo 10 interventi"
+     ]
+    },
+    {
+     "name": "Fosetil Al",
+     "n_max_sa": null,
+     "n_max_group": "(*)",
+     "group_with": [
+      "Fosfonato di potassio"
+     ],
+     "note": [
+      "(*) Tra Fosfonato di K e Fosetil Al al massimo 10 interventi"
+     ]
+    },
+    {
+     "name": "Mefentrifluconazolo",
+     "n_max_sa": "2",
+     "n_max_group": "6*",
+     "group_with": [
+      "Tebuconazolo",
+      "Difenoconazolo"
+     ],
+     "note": [
+      "(*) Tra gli IBE"
+     ]
+    },
+    {
+     "name": "Tebuconazolo",
+     "n_max_sa": "3*",
+     "n_max_group": "6*",
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Difenoconazolo"
+     ],
+     "note": [
+      "(*) Tra gli IBE"
+     ]
+    },
+    {
+     "name": "Difenoconazolo",
+     "n_max_sa": null,
+     "n_max_group": "6*",
+     "group_with": [
+      "Mefentrifluconazolo",
+      "Tebuconazolo"
+     ],
+     "note": [
+      "(*) Tra gli IBE"
+     ]
+    },
+    {
+     "name": "Penthiopyrad",
+     "n_max_sa": "2",
+     "n_max_group": "4*",
+     "group_with": [
+      "Boscalid",
+      "Fluxapyroxad",
+      "Fluopyram"
+     ],
+     "note": [
+      "(*) I 4 trattamenti vanno eseguiti almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Boscalid",
+     "n_max_sa": "3",
+     "n_max_group": "4*",
+     "group_with": [
+      "Penthiopyrad",
+      "Fluxapyroxad",
+      "Fluopyram"
+     ],
+     "note": [
+      "(*) I 4 trattamenti vanno eseguiti almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Fluxapyroxad",
+     "n_max_sa": "3",
+     "n_max_group": "4*",
+     "group_with": [
+      "Penthiopyrad",
+      "Boscalid",
+      "Fluopyram"
+     ],
+     "note": [
+      "(*) I 4 trattamenti vanno eseguiti almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Fluopyram",
+     "n_max_sa": "3",
+     "n_max_group": "4*",
+     "group_with": [
+      "Penthiopyrad",
+      "Boscalid",
+      "Fluxapyroxad"
+     ],
+     "note": [
+      "(*) I 4 trattamenti vanno eseguiti almeno in due blocchi"
+     ]
+    },
+    {
+     "name": "Trifloxystrobin",
+     "n_max_sa": null,
+     "n_max_group": "3",
+     "group_with": [
+      "Pyraclostrobin"
+     ],
+     "note": []
+    },
+    {
+     "name": "Pyraclostrobin",
+     "n_max_sa": null,
+     "n_max_group": "3",
+     "group_with": [
+      "Trifloxystrobin"
+     ],
+     "note": []
+    },
+    {
+     "name": "Captano",
+     "n_max_sa": "10*",
+     "n_max_group": "16*",
+     "group_with": [
+      "Dithianon",
+      "Dithianon (nella miscela Dithianon + Pyrimethanil)"
+     ],
+     "note": [
+      "(*) Possibili rischi per Captano di fitotossicità con olio bianco"
+     ]
+    },
+    {
+     "name": "Dithianon",
+     "n_max_sa": null,
+     "n_max_group": "16*",
+     "group_with": [
+      "Captano",
+      "Dithianon (nella miscela Dithianon + Pyrimethanil)"
+     ],
+     "note": [],
+     "note_group": [
+      "(*) Possibili rischi per Captano di fitotossicità con olio bianco"
+     ]
+    },
+    {
+     "name": "(Dithianon + Pyrimethanil)",
+     "n_max_sa": null,
+     "n_max_group": null,
+     "components": [
+      {
+       "name": "Dithianon",
+       "n_max_sa": null,
+       "n_max_group": "16*",
+       "group_with": [
+        "Captano",
+        "Dithianon"
+       ],
+       "note": [],
+       "note_group": [
+        "(*) Possibili rischi per Captano di fitotossicità con olio bianco"
+       ]
+      },
+      {
+       "name": "Pyrimethanil",
+       "n_max_sa": null,
+       "n_max_group": "6*",
+       "group_with": [
+        "Cyprodinil"
+       ],
+       "note": [
+        "(*) Tra Pyrimethanil e Cyprodinil al massimo 6 interventi all'anno"
+       ]
+      }
+     ],
+     "note": [
+      "(*) Tra Pyrimethanil e Cyprodinil al massimo 6 interventi all'anno"
+     ]
+    },
+    {
+     "name": "Cyprodinil",
+     "n_max_sa": "3",
+     "n_max_group": "6*",
+     "group_with": [
+      "Pyrimethanil (nella miscela Dithianon + Pyrimethanil)"
+     ],
+     "note": [
+      "(*) Tra Pyrimethanil e Cyprodinil al massimo 6 interventi all'anno"
+     ]
+    },
+    {
+     "name": "Fludioxonil",
+     "n_max_sa": "3",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Ziram",
+     "n_max_sa": "4",
+     "n_max_group": null,
+     "note": []
+    },
+    {
+     "name": "Fluazinam",
+     "n_max_sa": "(*)",
+     "n_max_group": null,
+     "note": [
+      "(*) Possibili rischi di fitotossicità con olio bianco"
+     ]
+    },
+    {
+     "name": "Dodina",
+     "n_max_sa": "4*",
+     "n_max_group": null,
+     "note": [
+      "(*) Il numero di interventi non è vincolante per le varietò sensibili a maculatura bruna"
+     ]
+    }
+   ],
+   "restrictions_and_notes": [],
+   "source": {
+    "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pero",
+    "file": "difesa_pero_2026_26-2.pdf",
+    "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pero-26-2-2026.pdf/@@download/file",
+    "year": 2026,
+    "pages": [
+     1
+    ]
+   },
+   "column_legend": {
+    "n_max_sa": "(1) numero massimo di interventi all'anno per singola s.a. o sottogruppo, indipendentemente dall'avversita'",
+    "n_max_group": "(2) numero massimo di interventi per gruppo di s.a., indipendentemente dall'avversita'"
+   },
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "trascrizione cella per cella della tabella del PDF (immagini 200-400 dpi), controllata in automatico sui valori stampati e sui bordi vettoriali delle celle; approvazione degli autori"
+  }
+ ],
+ "pairs_without_record": [
+  {
+   "host": "almond",
+   "crop": "mandorlo",
+   "disease": "brown_rot",
+   "reason": "nessuna scheda di difesa ER per questa coltura"
+  },
+  {
+   "host": "apple",
+   "crop": "melo",
+   "disease": "brown_rot",
+   "reason": "la scheda difesa_melo_2026.pdf non ha una riga per questa patologia"
+  },
+  {
+   "host": "pear",
+   "crop": "pero",
+   "disease": "brown_rot",
+   "reason": "la scheda difesa_pero_2026_26-2.pdf non ha una riga per questa patologia"
+  },
+  {
+   "host": "almond",
+   "crop": "mandorlo",
+   "disease": "leaf_curl",
+   "reason": "nessuna scheda di difesa ER per questa coltura"
+  },
+  {
+   "host": "almond",
+   "crop": "mandorlo",
+   "disease": "sharka",
+   "reason": "nessuna scheda di difesa ER per questa coltura"
+  },
+  {
+   "host": "cherry",
+   "crop": "ciliegio",
+   "disease": "sharka",
+   "reason": "la scheda difesa_ciliegio_2026.pdf non ha una riga per questa patologia"
+  }
+ ]
+}

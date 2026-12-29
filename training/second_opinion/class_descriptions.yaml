@@ -1,0 +1,69 @@
+# Class descriptions for the second opinion of the VLM.
+#
+# Written by the authors from general knowledge of plant pathology; not reviewed by a plant pathologist.
+# `version` enters the cache key of vlm_judge.py.
+#
+# The texts sent to the VLM are in English: open VLMs answer more reliably in English.
+# `description` applies to all hosts; `per_host` replaces it for the hosts listed.
+
+version: v1
+
+options_fixed:
+  none: "None of the options above: another disease, insect or mite damage, or abiotic damage (hail, sunburn, frost, chemical injury, nutrient deficiency)."
+  not_assessable: "The photo cannot be assessed: too blurry, too far away, the relevant plant part is not visible, or it is not a photo of the plant."
+
+hosts:
+  peach: "a peach tree (Prunus persica)"
+  apricot: "an apricot tree (Prunus armeniaca)"
+  cherry: "a cherry tree (Prunus avium or P. cerasus)"
+  plum: "a plum tree (Prunus domestica or P. salicina)"
+  almond: "an almond tree (Prunus dulcis)"
+  apple: "an apple tree (Malus domestica)"
+  pear: "a pear tree (Pyrus communis)"
+  kiwi: "a kiwifruit vine (Actinidia)"
+  unknown: "a fruit tree of unknown species"
+
+classes:
+  healthy:
+    name: healthy
+    description: "Healthy: no disease symptoms. Leaves green, flat and intact; fruit with smooth, unbroken skin of the normal colour for the variety; flowers and shoots without browning, wilting or ooze."
+    sources: []
+
+  brown_rot:
+    name: brown rot
+    agent: Monilinia laxa, M. fructicola, M. fructigena
+    description: "Brown rot (Monilinia): on fruit, a soft light-to-dark brown rot that spreads fast, often covered by grey or buff powdery tufts of spores, sometimes in concentric rings; rotten fruit can dry into dark shrivelled mummies. On flowers and shoots: blossoms turn brown and wilt but stay attached, twigs die back, sometimes with gum and cankers."
+    per_host:
+      apple: "Brown rot (Monilinia fructigena): mainly on fruit, a firm brown rot, often starting from a wound, with cream to buff spore pustules arranged in concentric rings; fruit may turn black and shiny or dry into a mummy."
+      pear: "Brown rot (Monilinia fructigena): mainly on fruit, a firm brown rot, often starting from a wound, with cream to buff spore pustules arranged in concentric rings; fruit may turn black and shiny or dry into a mummy."
+    sources: []
+
+  leaf_curl:
+    name: peach leaf curl
+    agent: Taphrina deformans
+    description: "Peach leaf curl (Taphrina deformans): young leaves thickened, puckered and curled, with blistered areas coloured red, purple, pink or pale yellow-green; later the blisters get a whitish-grey bloom and the leaves fall. Affected shoots are swollen; rarely, raised wrinkled reddish areas on young fruit."
+    sources: []
+
+  scab:
+    name: scab
+    agent: Venturia inaequalis (apple), Venturia pyrina (pear)
+    description: "Scab (Venturia): on leaves, olive-green to dark brown velvety spots, round or with feathery edges, that can merge and distort the leaf; on fruit, dark brown to black, rough, corky scabby spots that may crack the skin and deform the fruit."
+    sources: []
+
+  sharka:
+    name: sharka
+    agent: Plum pox virus (PPV)
+    description: "Sharka (Plum pox virus): on leaves, pale green to yellow rings, bands or line patterns and vein clearing; on fruit, pale or dark rings and blotches on the skin, sometimes sunken areas and deformation, and premature fruit drop. On apricot the rings can also appear on the stone; some peach cultivars show pink streaks on the petals."
+    sources: []
+
+  psa:
+    name: bacterial canker of kiwifruit (PSA)
+    agent: Pseudomonas syringae pv. actinidiae
+    description: "Bacterial canker of kiwifruit (Pseudomonas syringae pv. actinidiae): on leaves, small angular dark brown spots, often with a yellow halo; flower buds turning brown and dying; on canes and trunk, cankers with reddish-rust or whitish ooze, dieback and wilting of shoots."
+    sources: []
+
+  brown_spot:
+    name: brown spot of pear
+    agent: Stemphylium vesicarium
+    description: "Brown spot of pear (Stemphylium vesicarium): on fruit, small round brown to black necrotic spots that enlarge, can show concentric rings and lead to a soft rot; on leaves, small brown necrotic spots that can merge into large dead areas."
+    sources: []

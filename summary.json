@@ -1,0 +1,27 @@
+{
+  "scope": "Exact byte duplicates and contradictory class labels only; no expert diagnosis or near-duplicate review",
+  "peach_kept": 606,
+  "peach_classes": {
+    "Diseased_leaf": 128,
+    "Diseased_peach": 93,
+    "Healthy_leaf": 185,
+    "Healthy_peach": 200
+  },
+  "peach_excluded": {
+    "exact_duplicate": 193,
+    "conflicting_class": 2
+  },
+  "plantseg_kept": 439,
+  "plantseg_classes": {
+    "apple_scab": 168,
+    "peach_brown_rot": 90,
+    "peach_leaf_curl": 121,
+    "plum_brown_rot": 38,
+    "plum_pox_virus": 22
+  },
+  "plantseg_excluded": {
+    "conflicting_class": 6,
+    "exact_duplicate": 5
+  },
+  "plantseg_missing_masks": []
+}

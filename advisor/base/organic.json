@@ -1,0 +1,1000 @@
+{
+ "meta": {
+  "script": "advisor/extract_organic.py",
+  "note": "derivata dai record integrati verificati e dall'allegato I, consolidato; verificata"
+ },
+ "record": [
+  {
+   "id": "bio-2026-albicocco-monilia",
+   "host": "apricot",
+   "crop": "albicocco",
+   "disease": "brown_rot",
+   "regime": "biologico",
+   "agent": "fungo (Monilinia spp.)",
+   "treatment_criteria": "Interventi agronomici - all'impianto scegliere appropriati sesti, tenendo conto della vigoria del portinnesto e di ogni singola varietà - successivamente proporzionare adeguatamente gli apporti di azoto e gli interventi irrigui in modo da evitare una eccessiva vegetazione - curare il drenaggio Interventi di difesa - è opportuno trattare in pre-fioritura - se durante le successive fasi fino alla scamiciatura si verificano condizioni climatiche favorevoli all'infezione (elevata umidità e prolungata bagnatura della pianta), si consiglia di ripetere il trattamento - si consiglia di limitare gli interventi in pre-raccolta alle cvs ad elevata suscettibilità o in condizioni climatiche favorevoli all'infezione",
+   "allowed_substances": [
+    {
+     "name": "Bacillus subtilis",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Trichoderma atroviride",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "annex_entry": "Idrogenocarbonato di potassio",
+     "annex_number": "32D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Estratto acquoso di Lupinus albus dolce",
+     "annex_entry": "Estratto acquoso dei semi germinati di Lupinus albus dolce",
+     "annex_number": "28D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "annex_entry": "Zolfo",
+     "annex_number": "292 A",
+     "category": "altre sostanze attive",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Saccaromyces cerevisiae",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    }
+   ],
+   "excluded_substances": [
+    "Mefentrifluconazolo",
+    "Difenoconazolo",
+    "Tebuconazolo",
+    "(Tebuconazolo + Trifloxystrobin)",
+    "Mandestrobin",
+    "(Pyraclostrobin + Boscalid)",
+    "Fluopyram",
+    "Penthiopyrad",
+    "Isofetamid",
+    "Fenexamid",
+    "Fludioxonil",
+    "Ciprodinil",
+    "Pyrimethanil"
+   ],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata albicocco (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-albicocco-2026.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-albicocco-monilia",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-ciliegio-monilia",
+   "host": "cherry",
+   "crop": "ciliegio",
+   "disease": "brown_rot",
+   "regime": "biologico",
+   "agent": "fungo (Monilinia spp.)",
+   "treatment_criteria": "Interventi agronomici - limitare l'impiego dell'azoto ed intervenire con la potatura verde per contenere la vigoria vegetativa, favorire la penetrazione della luce e la circolazione dell'aria - asportare con la potatura rami e/o branche infetti Interventi di difesa - i trattamenti possono essere necessari da inizio fioritura a caduta petali - in caso di pioggia e/o elevata umidità, intervenire anche dalla fase di invaiatura fino in prossimità della raccolta",
+   "allowed_substances": [
+    {
+     "name": "Trichoderma atroviride",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Bacillus subtilis",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Metschnikowia fructicola",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "annex_entry": "Zolfo",
+     "annex_number": "292 A",
+     "category": "altre sostanze attive",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "annex_entry": "Idrogenocarbonato di potassio",
+     "annex_number": "32D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Estratto acquoso di Lupinus albus dolce",
+     "annex_entry": "Estratto acquoso dei semi germinati di Lupinus albus dolce",
+     "annex_number": "28D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    }
+   ],
+   "excluded_substances": [
+    "Fenexamid",
+    "Mefentrifluconazolo",
+    "Tebuconazolo",
+    "(Tebuconazolo + Tryfloxistrobin)",
+    "Mandestrobin",
+    "(Pyraclostrobin + Boscalid)",
+    "Boscalid",
+    "Fluopyram",
+    "Isofetamid",
+    "Fludioxonil",
+    "Fludioxonil + Ciprodinil"
+   ],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata ciliegio (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-ciliegio-e-ciliegio-acido-2026.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-ciliegio-monilia",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-pesco-monilia",
+   "host": "peach",
+   "crop": "pesco",
+   "disease": "brown_rot",
+   "regime": "biologico",
+   "agent": "fungo (Monilinia spp.)",
+   "treatment_criteria": "Interventi agronomici - in considerazione della scarsa efficacia degli interventi chimici, si raccomanda di prestare la massima attenzione alle misure di tipo agronomico - all'impianto scegliere appropriati sesti, tenendo conto della vigoria di ogni singolo portinnesto e di ogni singola varieta' - successivamente proporzionare adeguatamente gli apporti di azoto e gli interventi irrigui in modo da evitare un'eccessiva vegetazione - curare il drenaggio - l'esecuzione di potature verdi migliora l'arieggiamento della pianta creando condizioni meno favorevoli allo sviluppo dei marciumi - asportare e distruggere i frutti mummificati Interventi chimici - periodo fiorale: intervenire preventivamente solo su cultivar molto suscettibili se si verificano condizioni climatiche particolarmente favorevoli alla malattia - indurimento nocciolo: su varietà suscettibili intervenire in caso di condizioni climatiche favorevoli allo sviluppo della malattia - pre-raccolta: eseguire un trattamento 7-14 giorni prima della raccolta - in condizioni climatiche favorevoli alle infezioni, su varietà a maturazione medio tardiva particolarmente recettive e comunque per quelle destinate alla conservazione a medio e lungo periodo, si possono eseguire due interventi, possibilmente con sostanze attive con diverso meccanismo d'azione",
+   "allowed_substances": [
+    {
+     "name": "Trichoderma atroviride",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Bacillus subtilis",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Saccaromyces cerevisiae",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Metschnikowia fructicola",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "annex_entry": "Idrogenocarbonato di potassio",
+     "annex_number": "32D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Polisolfuro di calcio",
+     "annex_entry": "Zolfo calcico (polisolfuro di calcio)",
+     "annex_number": "345 A",
+     "category": "altre sostanze attive",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Estratto acquoso di Lupinus albus dolce",
+     "annex_entry": "Estratto acquoso dei semi germinati di Lupinus albus dolce",
+     "annex_number": "28D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    }
+   ],
+   "excluded_substances": [
+    "Fludioxonil",
+    "Ciprodinil",
+    "Pyrimethanil",
+    "Mefentrifluconazolo",
+    "Difenoconazolo",
+    "Tebuconazolo",
+    "(Tebuconazolo + Tryfloxistrobin)",
+    "Mandestrobin",
+    "(Pyraclostrobin + Boscalid)",
+    "Fluopyram",
+    "Penthiopyrad",
+    "Isofetamid",
+    "Fenexamid"
+   ],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pesco (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pesco-2026-27-1.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-pesco-monilia",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-susino-monilia",
+   "host": "plum",
+   "crop": "susino",
+   "disease": "brown_rot",
+   "regime": "biologico",
+   "agent": "fungo (Monilinia spp.)",
+   "treatment_criteria": "Interventi agronomici - scegliere appropriati sesti d'impianto tenendo conto della vigoria del portinnesto e di ogni singola varietà - successivamente proporzionare adeguatamente gli apporti di azoto e gli interventi irrigui in modo da evitare un eccessivo sviluppo vegetativo - curare il drenaggio Interventi chimici - su varietà ad alta recettività è opportuno intervenire in pre-fioritura - qualora durante la fioritura si verificassero condizioni climatiche favorevoli alla malattia (alta umidità o piovosità) si consiglia di ripetere il trattamento in post-fioritura - in condizioni climatiche favorevoli alla malattia, sulle cultivar ad elevata suscettibilità e su quelle destinate a medi e lunghi periodi di conservazione, si possono eseguire uno o due interventi, in prossimità della raccolta ponendo particolare attenzione ai tempi di carenza",
+   "allowed_substances": [
+    {
+     "name": "Estratto acquoso di semi germinati di Lupinus albus dolce",
+     "annex_entry": "Estratto acquoso dei semi germinati di Lupinus albus dolce",
+     "annex_number": "28D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Trichoderma atroviride",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Bacillus subtilis",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Saccaromyces cerevisiae",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Metschnikowia fructicola",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "annex_entry": "Zolfo",
+     "annex_number": "292 A",
+     "category": "altre sostanze attive",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "annex_entry": "Idrogenocarbonato di potassio",
+     "annex_number": "32D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    }
+   ],
+   "excluded_substances": [
+    "Fenexamid",
+    "Mefentrifluconazolo",
+    "Difenconazolo",
+    "Tebuconazolo",
+    "(Tebuconazolo + Tryfloxistrobin)",
+    "Mandestrobin",
+    "(Pyraclostrobin + Boscalid)",
+    "Fluopyram",
+    "Isofetamid",
+    "(Fludioxonil + Ciprodinil)",
+    "Fludioxonil"
+   ],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata susino (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-susino-2026.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-susino-monilia",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-pesco-bolla",
+   "host": "peach",
+   "crop": "pesco",
+   "disease": "leaf_curl",
+   "regime": "biologico",
+   "agent": "fungo (Taphrina deformans)",
+   "treatment_criteria": "Interventi chimici - si consiglia di eseguire un primo intervento alla caduta delle foglie - successivamente intervenire a fine inverno in forma preventiva in relazione alla prima pioggia infettante che si verifica dopo la rottura delle gemme a legno - sulla base dell'andamento climatico i Bollettini tecnici territoriali indicheranno l'eventuale necessità di ripetere l'intervento successivamente - si sconsiglia l'impiego di ziram su varietà sensibili (es. Red Haven) prima della completa defogliazione - prodotti rameici da usare preferibilmente in autunno negli impianti colpiti da batteriosi",
+   "allowed_substances": [
+    {
+     "name": "Trichoderma atroviride",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Polisolfuro di calcio",
+     "annex_entry": "Zolfo calcico (polisolfuro di calcio)",
+     "annex_number": "345 A",
+     "category": "altre sostanze attive",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Prodotti rameici",
+     "annex_entry": "Composti del rame: idrossido di rame, ossicloruro di rame, ossido di rame, poltiglia bordolese, solfato di rame tribasico",
+     "annex_number": "10E",
+     "category": "altre sostanze attive",
+     "conditions": "in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni",
+     "note": [
+      "scheda integrata ER: Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    }
+   ],
+   "excluded_substances": [
+    "Ziram",
+    "Captano",
+    "Mefentrifluconazolo",
+    "Difenoconazolo",
+    "(Tebuconazolo + Zolfo)",
+    "Dodina"
+   ],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pesco (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pesco-2026-27-1.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-pesco-bolla",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-melo-ticchiolatura",
+   "host": "apple",
+   "crop": "melo",
+   "disease": "scab",
+   "regime": "biologico",
+   "agent": "fungo (Venturia inaequalis / V. pirina)",
+   "treatment_criteria": "Interventi chimici - cadenzare i trattamenti a turno biologico oppure adottare un turno fisso o allungato in funzione dell'andamento climatico e della persistenza del fungicida - interrompere i trattamenti antiticchiolatura dopo la fase del frutto noce se nel frutteto non si rilevano attacchi di ticchiolatura",
+   "allowed_substances": [
+    {
+     "name": "Prodotti rameici",
+     "annex_entry": "Composti del rame: idrossido di rame, ossicloruro di rame, ossido di rame, poltiglia bordolese, solfato di rame tribasico",
+     "annex_number": "10E",
+     "category": "altre sostanze attive",
+     "conditions": "in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni",
+     "note": [
+      "scheda integrata ER: Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    },
+    {
+     "name": "Bacillus subtilis",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "annex_entry": "Zolfo",
+     "annex_number": "292 A",
+     "category": "altre sostanze attive",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Olio essenziale arancio dolce",
+     "annex_entry": "Olio di arancio",
+     "annex_number": "56 A",
+     "category": "altre sostanze attive",
+     "conditions": "tutti gli usi autorizzati, salvo erbicida",
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "annex_entry": "Idrogenocarbonato di potassio",
+     "annex_number": "32D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Laminarina",
+     "annex_entry": "Laminarin",
+     "annex_number": "12D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "l’alga bruna è ottenuta da acquacoltura biologica o da raccolta sostenibile conformemente all’allegato II, parte III, punto 2.4, del regolamento (UE) 2018/848",
+     "note": []
+    },
+    {
+     "name": "Polisolfuro di Calcio",
+     "annex_entry": "Zolfo calcico (polisolfuro di calcio)",
+     "annex_number": "345 A",
+     "category": "altre sostanze attive",
+     "conditions": "",
+     "note": []
+    }
+   ],
+   "excluded_substances": [
+    "Fosetil Al",
+    "Fosfonato di K",
+    "(Dithianon + Fosfonato di K)",
+    "Dithianon",
+    "Captano",
+    "Dodina",
+    "Ziram",
+    "(Pyraclostrobin + Boscalid)",
+    "Fluxapyroxad",
+    "Penthiopyrad",
+    "Fluopyram",
+    "Fluazinam",
+    "Pyrimethanil",
+    "Ciprodinil",
+    "Mefentrifluconazolo",
+    "Penconazolo",
+    "Tebuconazolo",
+    "Tetraconazolo",
+    "Difenconazolo"
+   ],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata melo (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-melo-2026.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-melo-ticchiolatura",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-pero-ticchiolatura",
+   "host": "pear",
+   "crop": "pero",
+   "disease": "scab",
+   "regime": "biologico",
+   "agent": "fungo (Venturia inaequalis / V. pirina)",
+   "treatment_criteria": "Interventi di difesa - intervenire preventivamente a partire dalla fase di rottura gemme cadenzando i trattamenti in relazione alla sensibilità varietale e alle condizioni climatiche - nei frutteti indenni sospendere gli interventi a fine volo delle ascospore, secondo le indicazioni riportate nei Bollettini tecnici territoriali - per Dodina e Dithianon si sconsiglia l'impiego su varietà sensibili alla maculatura bruna dopo l'allegagione - per i QoI se ne consiglia l'uso con prodotti a diverso meccanismo d'azione e se ne sconsiglia l'utilizzo con infezioni in atto - per le anilino-pirimidine se ne consiglia l'uso con prodotti a diverso meccanismo d'azione",
+   "allowed_substances": [
+    {
+     "name": "Laminarina",
+     "annex_entry": "Laminarin",
+     "annex_number": "12D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "l’alga bruna è ottenuta da acquacoltura biologica o da raccolta sostenibile conformemente all’allegato II, parte III, punto 2.4, del regolamento (UE) 2018/848",
+     "note": []
+    },
+    {
+     "name": "Prodotti rameici",
+     "annex_entry": "Composti del rame: idrossido di rame, ossicloruro di rame, ossido di rame, poltiglia bordolese, solfato di rame tribasico",
+     "annex_number": "10E",
+     "category": "altre sostanze attive",
+     "conditions": "in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni",
+     "note": [
+      "scheda integrata ER: Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    },
+    {
+     "name": "Bacillus subtilis",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Zolfo",
+     "annex_entry": "Zolfo",
+     "annex_number": "292 A",
+     "category": "altre sostanze attive",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Olio essenziale di arancio dolce",
+     "annex_entry": "Olio di arancio",
+     "annex_number": "56 A",
+     "category": "altre sostanze attive",
+     "conditions": "tutti gli usi autorizzati, salvo erbicida",
+     "note": []
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "annex_entry": "Idrogenocarbonato di potassio",
+     "annex_number": "32D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    },
+    {
+     "name": "Polisolfuro di Calcio",
+     "annex_entry": "Zolfo calcico (polisolfuro di calcio)",
+     "annex_number": "345 A",
+     "category": "altre sostanze attive",
+     "conditions": "",
+     "note": []
+    }
+   ],
+   "excluded_substances": [
+    "Fosetil Al",
+    "Fosfonato di potassio",
+    "(Ditianon + Fosfonato di K)",
+    "Ditianon",
+    "Captano",
+    "Dodina",
+    "Trifloxystrobin",
+    "Pyraclostrobin",
+    "(Pyraclostrobin + Boscalid)",
+    "Penthiopirad",
+    "Fluxapyroxad",
+    "Fluopyram",
+    "Difenoconazolo",
+    "Tebuconazolo",
+    "Tetraconazolo",
+    "Penconazolo",
+    "Mefentrifluconazolo",
+    "Pyrimethanil",
+    "Ciprodinil",
+    "Fluazinam",
+    "Ziram"
+   ],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pero (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pero-26-2-2026.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-pero-ticchiolatura",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-albicocco-sharka",
+   "host": "apricot",
+   "crop": "albicocco",
+   "disease": "sharka",
+   "regime": "biologico",
+   "agent": "virus (Plum pox virus), trasmesso da afidi",
+   "treatment_criteria": "Interventi agronomici - impiegare materiale vivaistico certificato - effettuare controlli periodici e se si individuano sintomi avvisare tempestivamente il Servizio fitosanitario regionale - applicare rigorosamente le prescrizioni previste dagli Ispettori fitosanitari",
+   "allowed_substances": [],
+   "excluded_substances": [],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata albicocco (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-albicocco-2026.pdf/@@download/file",
+     "pages": [
+      2
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-albicocco-sharka",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-pesco-sharka",
+   "host": "peach",
+   "crop": "pesco",
+   "disease": "sharka",
+   "regime": "biologico",
+   "agent": "virus (Plum pox virus), trasmesso da afidi",
+   "treatment_criteria": "Interventi agronomici - impiegare materiale vivaistico certificato - effettuare controlli periodici e, se si individuano sintomi, avvisare tempestivamente il Servizio fitosanitario regionale - applicare rigorosamente le prescrizioni previste dagli Ispettori fitosanitari",
+   "allowed_substances": [],
+   "excluded_substances": [],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pesco (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pesco-2026-27-1.pdf/@@download/file",
+     "pages": [
+      2
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-pesco-sharka",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-susino-sharka",
+   "host": "plum",
+   "crop": "susino",
+   "disease": "sharka",
+   "regime": "biologico",
+   "agent": "virus (Plum pox virus), trasmesso da afidi",
+   "treatment_criteria": "Interventi agronomici - impiegare materiale vivaistico certificato - effettuare controlli periodici e, se si individuano sintomi, avvisare tempestivamente il Servizio fitosanitario regionale - applicare rigorosamente le prescrizioni previste dagli Ispettori fitosanitari",
+   "allowed_substances": [],
+   "excluded_substances": [],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata susino (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-susino-2026.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-susino-sharka",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-actinidia-psa",
+   "host": "kiwi",
+   "crop": "actinidia",
+   "disease": "psa",
+   "regime": "biologico",
+   "agent": "batterio (Pseudomonas syringae pv. actinidiae)",
+   "treatment_criteria": "Interventi agronomici - impiegare materiale di propagazione sano secondo le indicazioni stabilite dal Servizio fitosanitario regionale - effettuare concimazioni equilibrate - effettuare una potatura che consenta un buon arieggiamento della chioma - effettuare la disinfezione degli attrezzi da taglio con sali di ammonio quaternari (benzalconio cloruro) - disinfettare le superfici di taglio e ricoprirle con mastici protettivi - evitare irrigazioni sovrachioma - monitorare frequentemente gli impianti - tagliare ed eliminare le parti infette ad una distanza di almeno 60 cm al di sotto dell'area colpita Interventi chimici intervenire in considerazione dell'andamento stagionale e sulla base delle indicazioni dei Bollettini tecnici provinciali",
+   "allowed_substances": [
+    {
+     "name": "Bacillus subtilis",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": [
+      "scheda integrata ER: Da impiegare preferibilmente in fioritura"
+     ]
+    },
+    {
+     "name": "Laminarina",
+     "annex_entry": "Laminarin",
+     "annex_number": "12D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "l’alga bruna è ottenuta da acquacoltura biologica o da raccolta sostenibile conformemente all’allegato II, parte III, punto 2.4, del regolamento (UE) 2018/848",
+     "note": []
+    },
+    {
+     "name": "Prodotti rameici",
+     "annex_entry": "Composti del rame: idrossido di rame, ossicloruro di rame, ossido di rame, poltiglia bordolese, solfato di rame tribasico",
+     "annex_number": "10E",
+     "category": "altre sostanze attive",
+     "conditions": "in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni",
+     "note": [
+      "scheda integrata ER: Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    }
+   ],
+   "excluded_substances": [
+    "Forchlorfenuron"
+   ],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata actinidia (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-actinidia-2026.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-actinidia-psa",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  },
+  {
+   "id": "bio-2026-pero-maculatura_bruna",
+   "host": "pear",
+   "crop": "pero",
+   "disease": "brown_spot",
+   "regime": "biologico",
+   "agent": "fungo (Stemphylium vesicarium)",
+   "treatment_criteria": "Interventi agronomici - limitare l'irrigazione, in particolare quella soprachioma - interrare le foglie colpite trattate preventivamente con urea - raccogliere e distruggere i frutti colpiti - nei pereti colpiti in forma grave nell'anno precedente, si prevedono interventi a cadenza di 6-8 giorni con particolare attenzione nei periodi caratterizzati da prolungata bagnatura - nei pereti ancora indenni, si consiglia di effettuare rilievi settimanali allo scopo di poter intervenire alla comparsa delle prime macchie Il momento preciso per l'intervento è indicato dai Bollettini tecnici provinciali sulla base delle indicazioni dei modelli previsionali Alcune delle cv sensibili alla maculatura: Abate Fetel, Decana, Kaiser, Passa Crassana, Harrow sweet, Rosada, Conference, General Leclerc, Pakam's triunph, Decana di inverno, Angelys, Cascade e Ercole d'Este",
+   "allowed_substances": [
+    {
+     "name": "Bacillus amyloliquefaciens",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "(Trichoderma asperellum + Trichoderma gamsii)",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": [
+      "scheda integrata ER: Per trattamento del cotico erboso"
+     ]
+    },
+    {
+     "name": "Bacillus subtilis",
+     "annex_entry": "Microrganismi (sezione 3)",
+     "annex_number": "",
+     "category": "microrganismi",
+     "conditions": "tutti i microrganismi approvati (Reg. 540/2011, parti A, B, D), purche' non OGM e nel rispetto delle relazioni di revisione",
+     "note": []
+    },
+    {
+     "name": "Prodotti rameici",
+     "annex_entry": "Composti del rame: idrossido di rame, ossicloruro di rame, ossido di rame, poltiglia bordolese, solfato di rame tribasico",
+     "annex_number": "10E",
+     "category": "altre sostanze attive",
+     "conditions": "in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni",
+     "note": [
+      "scheda integrata ER: Si raccomanda di non superare il quantitativo di 4 kg di s.a./ha/anno"
+     ]
+    },
+    {
+     "name": "Bicarbonato di potassio",
+     "annex_entry": "Idrogenocarbonato di potassio",
+     "annex_number": "32D",
+     "category": "sostanze attive a basso rischio",
+     "conditions": "",
+     "note": []
+    }
+   ],
+   "excluded_substances": [
+    "Fosfonato di potassio",
+    "Fosetil Al",
+    "Mefentrifluconazolo",
+    "Tebuconazolo",
+    "Difenoconazolo",
+    "Penthiopyrad",
+    "Boscalid",
+    "Fluxapyroxad",
+    "Fluopyram",
+    "Trifloxystrobin",
+    "Pyraclostrobin",
+    "Captano",
+    "Dithianon",
+    "(Dithianon + Pyrimethanil)",
+    "Cyprodinil",
+    "Fludioxonil",
+    "Ziram",
+    "Fluazinam",
+    "Dodina"
+   ],
+   "sources": [
+    {
+     "title": "Reg. di esecuzione (UE) 2021/1165, allegato I, testo consolidato",
+     "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:02021R1165-20260101"
+    },
+    {
+     "title": "Disciplinari di produzione integrata Emilia-Romagna 2026, Difesa integrata pero (criteri di intervento e sostanze di partenza)",
+     "url": "https://agricoltura.regione.emilia-romagna.it/produzioni-agroalimentari/agricoltura-sostenibile/agricoltura-integrata/Collezione-dpi/dpi_2026/norme-tecniche-di-coltura/arboree/frutticole/difesa-pero-26-2-2026.pdf/@@download/file",
+     "pages": [
+      1
+     ]
+    }
+   ],
+   "derives_from": "dpi-er-2026-pero-maculatura_bruna",
+   "status": "verified",
+   "verified_by": "authors",
+   "verification_method": "ogni sostanza ammessa confrontata con la voce dell'allegato I e la sua condizione; microrganismi controllati sull'approvazione nel Reg. 540/2011 (parti A, B o D); ogni sostanza esclusa controllata come assente dall'allegato I; corrispondenze dei nomi ricontrollate a mano",
+   "general_conditions": "i prodotti devono essere autorizzati a norma del Reg. (CE) 1107/2009 e usati secondo le condizioni del Reg. (UE) 540/2011 e dell'autorizzazione nazionale; si usano solo se le misure preventive dell'allegato II, parte I, punto 1.10.1 del Reg. (UE) 2018/848 non bastano a proteggere le piante (allegato I del Reg. (UE) 2021/1165, premessa)",
+   "warning": "usare solo prodotti commerciali registrati per la coltura e ammessi in biologico; verificare l'etichetta"
+  }
+ ],
+ "pairs_without_record": [
+  {
+   "host": "almond",
+   "crop": "mandorlo",
+   "disease": "brown_rot",
+   "reason": "nessuna scheda di difesa ER per questa coltura"
+  },
+  {
+   "host": "apple",
+   "crop": "melo",
+   "disease": "brown_rot",
+   "reason": "la scheda difesa_melo_2026.pdf non ha una riga per questa patologia"
+  },
+  {
+   "host": "pear",
+   "crop": "pero",
+   "disease": "brown_rot",
+   "reason": "la scheda difesa_pero_2026_26-2.pdf non ha una riga per questa patologia"
+  },
+  {
+   "host": "almond",
+   "crop": "mandorlo",
+   "disease": "leaf_curl",
+   "reason": "nessuna scheda di difesa ER per questa coltura"
+  },
+  {
+   "host": "almond",
+   "crop": "mandorlo",
+   "disease": "sharka",
+   "reason": "nessuna scheda di difesa ER per questa coltura"
+  },
+  {
+   "host": "cherry",
+   "crop": "ciliegio",
+   "disease": "sharka",
+   "reason": "la scheda difesa_ciliegio_2026.pdf non ha una riga per questa patologia"
+  }
+ ]
+}

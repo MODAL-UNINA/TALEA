@@ -1,0 +1,149 @@
+{
+ "source": "schede di difesa integrata ER 2026 in sources/dpi_er_2026/ (crittogame, batteriosi, virosi)",
+ "rows_sheets": {
+  "Batteriosi (PSA=Pseudomonas syringae pv. actinidiae, Pseudomonas spp.)": [
+   "actinidia"
+  ],
+  "Bolla del pesco (Taphrina deformans)": [
+   "pesco"
+  ],
+  "Cancri e disseccamenti rameali (Nectria galligena, ecc.)": [
+   "pero"
+  ],
+  "Cancri e disseccamenti rameali (Nectria galligena,etc.)": [
+   "melo"
+  ],
+  "Cancri rameali (Fusicoccum amygdali, Cytospora spp.)": [
+   "pesco"
+  ],
+  "Cancro batterico (Pseudomonas syringae pv. morsprunorum Xanthomonas sp.)": [
+   "ciliegio"
+  ],
+  "Cancro batterico delle drupacee (Xanthomonas campestris pv. pruni)": [
+   "susino"
+  ],
+  "Cancro o maculatura batterica delle drupacee (Xanthomonas campestris pv. pruni) (Xanthomonas arboricola pv. pruni)": [
+   "pesco"
+  ],
+  "Cilindrosporiosi (Apiognomonia erythrostoma) (Cylindrosporium padi)": [
+   "ciliegio"
+  ],
+  "Colpo di fuoco (Erwinia amylovora)": [
+   "pero"
+  ],
+  "Colpo di fuoco batterico (Erwinia amylovora)": [
+   "melo"
+  ],
+  "Corineo (Wilsonomyces carpophilus)": [
+   "albicocco",
+   "ciliegio",
+   "pesco",
+   "susino"
+  ],
+  "Fumaggine (Gleodes pomigena, Leptodontium elatius Geastrumia polystigmatis, Schizothyrium pomi)": [
+   "melo"
+  ],
+  "Glomerella (Colletotrichum spp.)": [
+   "melo"
+  ],
+  "Maculatura bruna (Stemphylium vesicarium)": [
+   "pero"
+  ],
+  "Maculatura fuligginosa (Cladosporium cladosporoides, Alternaria sp., Aureobasidium pullulans)": [
+   "melo"
+  ],
+  "Maculatura rossa (Apiognomonia erythrostoma) (Xanthomonas pruni Pseudomonas syringae)": [
+   "albicocco"
+  ],
+  "Maculatura rossa e": [
+   "ciliegio"
+  ],
+  "Mal bianco (Podosphaera clandestina Sphaeroteca pannosa)": [
+   "albicocco"
+  ],
+  "Mal bianco (Podosphaera leucotricha - Oidium farinosum)": [
+   "melo"
+  ],
+  "Mal bianco (Sphaerotheca pannosa)": [
+   "pesco",
+   "susino"
+  ],
+  "Marciume del colletto (Phytophthora cactorum)": [
+   "pero"
+  ],
+  "Marciume del colletto (Phytophthora spp.)": [
+   "actinidia",
+   "melo"
+  ],
+  "Marciumi (Neofabraea vagabunda)": [
+   "melo"
+  ],
+  "Marciumi (Neofabrea vagabunda)": [
+   "pero"
+  ],
+  "Monilia (Monilia spp.)": [
+   "albicocco",
+   "ciliegio",
+   "pesco",
+   "susino"
+  ],
+  "Muffa grigia (Botrytis cinerea)": [
+   "actinidia"
+  ],
+  "Necrosi batterica gemme e fiori (Pseudomonas syringae)": [
+   "pero"
+  ],
+  "Nerume delle drupacee (Cladosporium carpophilum)": [
+   "albicocco",
+   "pesco",
+   "susino"
+  ],
+  "Patina bianca (Tilletiopsis sp.)": [
+   "melo"
+  ],
+  "Ruggine (Tranzschelia pruni-spinosae)": [
+   "susino"
+  ],
+  "Sclerotinia (Sclerotinia spp.)": [
+   "actinidia"
+  ],
+  "Sharka (Plum pox virus)": [
+   "albicocco",
+   "pesco",
+   "susino"
+  ],
+  "Ticchiolatura (Venturia inaequalis)": [
+   "melo"
+  ],
+  "Ticchiolatura (Venturia pirina)": [
+   "pero"
+  ]
+ },
+ "outside_system": [
+  "cancri e disseccamenti rameali",
+  "cancri rameali",
+  "cancro batterico",
+  "cancro batterico delle drupacee",
+  "cancro o maculatura batterica delle drupacee",
+  "cilindrosporiosi",
+  "colpo di fuoco",
+  "colpo di fuoco batterico",
+  "corineo",
+  "fumaggine",
+  "glomerella",
+  "maculatura fuligginosa",
+  "maculatura rossa",
+  "mal bianco",
+  "marciume del colletto",
+  "marciumi",
+  "muffa grigia",
+  "necrosi batterica gemme e fiori",
+  "nerume delle drupacee",
+  "patina bianca",
+  "ruggine",
+  "sclerotinia"
+ ],
+ "synonyms": {
+  "oidio": "mal bianco"
+ }
+}

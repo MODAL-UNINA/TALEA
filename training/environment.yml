@@ -1,0 +1,31 @@
+
+# Environment for training the extended AGRIFOLD classifier (versions aligned with the public AGRIFOLD code).
+#   conda env create -f training/environment.yml && conda activate sowres-train
+# On older GPUs or without a GPU the code also runs with torch 1.13 / torchvision 0.14.
+name: sowres-train
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pytorch::pytorch=2.5
+  - pytorch::pytorch-cuda=12.1
+  - pytorch::torchvision=0.20
+  - pandas>=1.5
+  - scikit-learn>=1.2
+  - pillow>=9.4
+  - matplotlib>=3.7
+  - scipy>=1.10
+  - pyyaml>=6
+  - requests>=2.28
+  - pip
+  - pip:
+      - flwr[simulation]>=1.12,<2   # for the federated phase
+      # VLM second opinion (second_opinion/). The torch and torchvision lines are constraints, not installations: they
+      # match the conda versions and stop pip from replacing them (see pip_constraints.txt).
+      - torch==2.5.1
+      - torchvision==0.20.1
+      - transformers==4.57.6
+      - accelerate>=1.2,<2

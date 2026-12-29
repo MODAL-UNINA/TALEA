@@ -1,0 +1,68 @@
+number,cas,entry,category,conditions
+1C,,Equisetum arvense L.*,sostanze di base,
+2C,70694-72-3,Chitosano cloridrato (2),sostanze di base,"ottenuto da Aspergillus o da acquacoltura biologica o da attività di pesca sostenibili, quali definite all’articolo 2 del regolamento (UE) n. 1380/2013 del Parlamento europeo e del Consiglio ( 2 )"
+3C,57-50-1,Saccarosio*,sostanze di base,
+4C,1305-62-0,Idrossido di calcio,sostanze di base,
+5C,90132-02-8,Aceto*,sostanze di base,
+6C,8002-43-5,Lecitine*,sostanze di base,
+7C,-,Salix spp. cortex*,sostanze di base,
+8C,57-48-7,Fruttosio*,sostanze di base,
+9C,144-55-8,Idrogenocarbonato di sodio,sostanze di base,
+10C,92129-90-3,Siero di latte*,sostanze di base,
+11C,7783-28-0,Fosfato diammonico,sostanze di base,solo in trappole
+12C,8001-21-6,Olio di girasole*,sostanze di base,
+14C,84012-40-8 90131-83-2,Urtica spp. (estratto di Urtica dioica) (estratto di Urtica urens)*,sostanze di base,
+15C,7722-84-1,Perossido di idrogeno,sostanze di base,
+16C,7647-14-5,Cloruro di sodio,sostanze di base,
+17C,8029-31-0,Birra*,sostanze di base,
+18C,-,Polvere di semi di senape*,sostanze di base,
+19C,14807-96-6,Metasilicato di magnesio idrogeno minerale silicatico (Talco E 553b),sostanze di base,
+20C,8002-72-0,Olio di cipolla*,sostanze di base,
+21C,52-89-1,L-cisteina (E 920),sostanze di base,
+22C,8049-98-7,Latte vaccino*,sostanze di base,
+23C,-,Estratto di bulbo di Allium cepa * L.,sostanze di base,
+24C,9012-76-4,Chitosano*,sostanze di base,"ottenuto da Aspergillus o da acquacoltura biologica o da attività di pesca sostenibili, quali definite all’articolo 2 del regolamento (UE) n. 1380/2013"
+2D,,COS-OGA,sostanze attive a basso rischio,
+3D,,Cerevisane e altri prodotti basati su frammenti di cellule di microrganismi,sostanze attive a basso rischio,non provenienti da OGM
+5D,10045-86-6,Fosfato ferrico (ortofosfato di ferro (III)],sostanze attive a basso rischio,
+12D,9008-22-4,Laminarin,sostanze attive a basso rischio,"l’alga bruna è ottenuta da acquacoltura biologica o da raccolta sostenibile conformemente all’allegato II, parte III, punto 2.4, del regolamento (UE) 2018/848"
+16D,CAS non attribuito,ABE-IT 56 (componenti del lisato di Saccharomyces cerevisiae ceppo DDSF623),sostanze attive a basso rischio,non proveniente da OGM non prodotto utilizzando substrati di coltivazione di origine OGM
+19D,23960-07-8,Lavandulyl senecioato,sostanze attive a basso rischio,
+20D,10058-44-3,Pirofosfato ferrico,sostanze attive a basso rischio,
+24D,144-55-8,Idrogenocarbonato di sodio,sostanze attive a basso rischio,
+28D,,Estratto acquoso dei semi germinati di Lupinus albus dolce,sostanze attive a basso rischio,
+32D,298-14-6,Idrogenocarbonato di potassio,sostanze attive a basso rischio,
+38D,,Feromoni di lepidotteri a catena lineare (acetati),sostanze attive a basso rischio,
+39D,98999-15-6,Grasso di pecora,sostanze attive a basso rischio,usato come repellente olfattivo
+44D,14808-60-7 e 7631-86-9,Sabbia di quarzo Biossido di silicio,sostanze attive a basso rischio,
+139 A,131929-60-7 131929-63-0,Spinosad,altre sostanze attive,
+225 A,124-38-9,Biossido di carbonio,altre sostanze attive,
+227 A,74-85-1,Etilene,altre sostanze attive,soltanto su banane e patate; può essere però usato sugli agrumi nell’ambito della strategia per la prevenzione degli attacchi della mosca della frutta
+230 A,i.a. 67701-09-1,Acidi grassi,altre sostanze attive,"tutti gli usi autorizzati, salvo erbicida"
+231 A,8008-99-9,Estratto di aglio (Allium sativum),altre sostanze attive,
+234 A,N. CAS non attribuito N. CIPAC 901,Proteine idrolizzate tranne la gelatina,altre sostanze attive,
+220 A,1332-58-7,Silicato di alluminio (caolino),altre sostanze attive,
+236 A,61790-53-2,Kieselgur (terra diatomacea),altre sostanze attive,
+343 A,11141-17-6 84696-25-3,Azadiractina (estratto di margosa),altre sostanze attive,estratto dai semi dell’albero del neem ( Azadirachta indica )
+240 A,8000-29-1,Olio di citronella,altre sostanze attive,"tutti gli usi autorizzati, salvo erbicida"
+241 A,84961-50-2,Olio di chiodi di garofano,altre sostanze attive,"tutti gli usi autorizzati, salvo erbicida"
+242 A,8002-13-9,Olio di colza,altre sostanze attive,"tutti gli usi autorizzati, salvo erbicida"
+243 A,8008-79-5,Olio di menta verde,altre sostanze attive,"tutti gli usi autorizzati, salvo erbicida"
+56 A,8028-48-6 5989-27-5,Olio di arancio,altre sostanze attive,"tutti gli usi autorizzati, salvo erbicida"
+228 A,68647-73-4,Olio di Melaleuca alternifolia,altre sostanze attive,"tutti gli usi autorizzati, salvo erbicida"
+246 A,8003-34-7,Piretrine estratte da vegetali,altre sostanze attive,
+292 A,7704-34-9,Zolfo,altre sostanze attive,
+294 A 295 A,64742-46-7 72623-86-0 97862-82-3 8042-47-5,Oli di paraffina,altre sostanze attive,
+345 A,1344-81-6,Zolfo calcico (polisolfuro di calcio),altre sostanze attive,
+44B,9050-36-6,Maltodestrina,altre sostanze attive,
+45B,97-53-0,Eugenolo,altre sostanze attive,
+46B,106-24-1,Geraniolo,altre sostanze attive,
+47B,89-83-8,Timolo,altre sostanze attive,
+153B e altre,,Feromoni e altri semiochimici,altre sostanze attive,
+10E,20427-59-2,Idrossido di rame,altre sostanze attive,in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni
+10E,1332-65-6 1332-40-7,Ossicloruro di rame,altre sostanze attive,in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni
+10E,1317-39-1,Ossido di rame,altre sostanze attive,in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni
+10E,8011-63-0,Poltiglia bordolese,altre sostanze attive,in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni
+10E,12527-76-3,Solfato di rame tribasico,altre sostanze attive,in conformità del regolamento di esecuzione (UE) n. 540/2011 esclusivamente gli impieghi che comportano un’applicazione totale non superiore a 28 kg di rame per ettaro nell’arco di 7 anni
+40A,52918-63-5,Deltametrina,altre sostanze attive,"solo in trappole con specifiche sostanze attrattive contro Bactrocera oleae , Ceratitis capitata e Rhagoletis completa"
+5E,91465-08-6,Lambda-cialotrina,altre sostanze attive,solo in trappole con specifiche sostanze attrattive contro Bactrocera oleae e Ceratitis capitata
